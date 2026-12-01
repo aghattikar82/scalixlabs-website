@@ -26,6 +26,10 @@ const faqs = [
         answer: "Our platforms are engineered for tangible business outcomes: YUKTA VERSE achieved an initial 150% growth surge in learner engagement, SLN Homes generated a +240% increase in inbound room inquiries and tour bookings with sub-second page speeds, and V2 Properties established an elite luxury real estate portal that captures high-intent investor prospects."
     },
     {
+        question: "How are your growth packages and development projects scoped?",
+        answer: "Every business has different goals, technical requirements, and timelines. Rather than forcing one-size-fits-all pricing, we offer feature-packed growth packages (Growth Starter, Performance Scale, and Growth Partner) plus custom software scopes. After a quick strategy call to understand the features you need, we provide a tailored roadmap and custom proposal."
+    },
+    {
         question: "How do we get started with Scalix Labs?",
         answer: "You can book a free strategy call or fill out the contact form. We will review your goals, examine your current setup, and provide an actionable growth roadmap along with transparent scope and milestones."
     }

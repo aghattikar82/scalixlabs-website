@@ -52,7 +52,7 @@ export default function PricingPopup({ isOpen, onClose, selectedPlan }: PricingP
                     method: "POST",
                     headers: { "Content-Type": "application/json" },
                     body: JSON.stringify({
-                        Source: `Pricing Form - ${selectedPlan} Plan`,
+                        Source: `Package Inquiry - ${selectedPlan} Plan`,
                         Name: formData.fullName,
                         Email: formData.email,
                         Phone: formData.phone,

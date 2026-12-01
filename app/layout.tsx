@@ -222,6 +222,14 @@ const faqSchema = {
         text: "Scalix Labs has delivered multiple notable platforms including YUKTA VERSE (an AI & Tech learning platform with 150% growth), SLN Homes (a high-converting co-living and 1 BHK rental platform in Bengaluru with +240% inquiries), and V2 Properties (a luxury real estate discovery and investment portal).",
       },
     },
+    {
+      "@type": "Question",
+      name: "How are Scalix Labs growth packages and development projects scoped?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Every engagement is customized around your required features, deliverables, and growth targets. We offer Growth Starter, Performance Scale, and Growth Partner packages alongside custom software scopes, providing a tailored roadmap and proposal after a free strategy call.",
+      },
+    }
   ],
 };
 

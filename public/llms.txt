@@ -9,6 +9,11 @@
 - [Lead Generation Systems](https://www.scalixlabs.in/#services): Automated marketing funnels that capture high-intent inquiries and nurture them with WhatsApp and CRM integration.
 - [SEO & Organic Growth](https://www.scalixlabs.in/#services): Technical SEO audits, local search visibility, keyword mapping, schema markup, and authority building.
 
+## Growth Packages (Custom Proposals)
+- **Growth Starter (Basic)**: Meta & Google Search campaigns, conversion-focused landing page, WhatsApp & lead form integration, basic email automation, and monthly reporting.
+- **Performance Scale (Pro)**: Full Meta & Google (Search, Display, Retargeting) strategy, multi-page conversion optimization, email & WhatsApp automation sequences, basic SEO, and daily social media content.
+- **Growth Partner (Premium)**: Full-funnel performance marketing (Meta, Google, YouTube), website CRO, SEO growth strategy, AI-powered creative production, n8n/AI automation workflows, and a dedicated growth strategist.
+
 ## Selected Case Studies
 - [YUKTA VERSE](https://www.scalixlabs.in/work/yuktaverse): AI & Technology Learning Platform. Built an end-to-end digital learning experience with custom program discovery, mentor trust architecture, and enrollment consultation funnels resulting in a 150% growth surge. Live at yuktaverse.com.
 - [SLN HOMES](https://www.scalixlabs.in/work/sln-homes): Residential & Co-Living Web Platform in Bengaluru. Designed a mobile-first accommodation portal with room configuration showcases, transit landmark proximity, and one-tap WhatsApp booking channels delivering a +240% inquiry increase. Live at slnhomes.in.

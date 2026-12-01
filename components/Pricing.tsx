@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { CheckCircle2, Zap, Rocket, Star } from "lucide-react";
+import { CheckCircle2, Zap, Rocket, Star, Sparkles } from "lucide-react";
 import { useState } from "react";
 import PricingPopup from "./PricingPopup";
 
@@ -10,8 +10,7 @@ const plans = [
         name: "Basic",
         subtitle: "Growth Starter",
         description: "For Businesses Starting Digital Growth",
-        price: "₹17,999",
-        period: "/ month",
+        tierLabel: "Custom Tailored Plan",
         features: [
             "Meta Ads Campaign Management",
             "Google Ads (Search Campaign Setup & Optimization)",
@@ -23,7 +22,7 @@ const plans = [
             "Basic Conversion Tracking Setup"
         ],
         goal: "Launch campaigns, generate qualified leads, and validate acquisition channels.",
-        cta: "Get Started",
+        cta: "Request Custom Proposal",
         icon: Zap,
         color: "text-blue-400",
         bgAccent: "bg-blue-500/10",
@@ -35,8 +34,7 @@ const plans = [
         name: "Pro",
         subtitle: "Performance Scale",
         description: "For Businesses Ready to Scale",
-        price: "₹29,999",
-        period: "/ month",
+        tierLabel: "Custom Growth Proposal",
         features: [
             "Full Meta Ads Strategy & Optimization",
             "Google Ads (Search + Display + Retargeting)",
@@ -50,7 +48,7 @@ const plans = [
             "Daily Social Media Content (Design + Captions)"
         ],
         goal: "Increase lead volume, improve cost efficiency, and build scalable acquisition systems.",
-        cta: "Start Scaling",
+        cta: "Get Your Custom Plan",
         icon: Star,
         color: "text-primary",
         bgAccent: "bg-primary/20",
@@ -62,8 +60,7 @@ const plans = [
         name: "Premium",
         subtitle: "Growth Partner",
         description: "For Brands Seeking Predictable Growth Systems",
-        price: "₹39,999",
-        period: "/ month",
+        tierLabel: "Dedicated Partner Scope",
         features: [
             "Complete Performance Mktg. (Meta + Google + YouTube)",
             "Full Funnel Strategy & Implementation",
@@ -98,7 +95,7 @@ export default function Pricing() {
     };
 
     return (
-        <section id="pricing" className="py-24 relative overflow-hidden bg-background border-t border-white/5">
+        <section id="packages" className="py-24 relative overflow-hidden bg-background border-t border-white/5">
             <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-2xl h-[400px] bg-primary/10 blur-[150px] rounded-full pointer-events-none" />
 
             <div className="container mx-auto px-6 max-w-7xl relative z-10">
@@ -110,7 +107,7 @@ export default function Pricing() {
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-card mb-6"
                     >
                         <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
-                        <span className="text-sm font-medium text-primary uppercase tracking-wider">Transparent Pricing</span>
+                        <span className="text-sm font-medium text-primary uppercase tracking-wider">Growth Packages</span>
                     </motion.div>
                     <motion.h2
                         initial={{ opacity: 0, y: 20 }}
@@ -119,7 +116,7 @@ export default function Pricing() {
                         transition={{ delay: 0.1 }}
                         className="text-4xl md:text-5xl font-heading font-bold text-white mb-6"
                     >
-                        Simple, Scalable <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-cyan-400">Pricing</span>
+                        Feature-Packed Solutions <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-cyan-400">Built to Scale</span>
                     </motion.h2>
                     <motion.p
                         initial={{ opacity: 0 }}
@@ -128,7 +125,7 @@ export default function Pricing() {
                         transition={{ delay: 0.2 }}
                         className="text-xl text-gray-400 max-w-2xl mx-auto"
                     >
-                        Growth plans designed for modern businesses. Custom software & web development projects are quoted based on scope.
+                        Every business has unique goals. Explore our full-stack growth capabilities and get a custom proposal tailored to the exact features you need.
                     </motion.p>
                 </div>
 
@@ -159,11 +156,11 @@ export default function Pricing() {
                                     </div>
                                 </div>
 
-                                <p className="text-gray-400 text-sm mb-6 h-10">{plan.description}</p>
+                                <p className="text-gray-400 text-sm mb-5 min-h-[2.5rem]">{plan.description}</p>
 
-                                <div className="flex items-baseline gap-2">
-                                    <span className="text-4xl font-heading font-extrabold text-white">{plan.price}</span>
-                                    <span className="text-gray-500 font-medium">{plan.period}</span>
+                                <div className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/[0.04] border border-white/10">
+                                    <Sparkles className={`w-4 h-4 ${plan.color}`} />
+                                    <span className="text-sm font-semibold text-white">{plan.tierLabel}</span>
                                 </div>
                             </div>
 
@@ -228,7 +225,7 @@ export default function Pricing() {
                     className="mt-8 text-center"
                 >
                     <p className="text-gray-500 text-sm px-6 py-3 rounded-full border border-white/10 bg-white/[0.02] inline-block">
-                        <strong className="text-gray-400">Note:</strong> Ad spend is separate from management fees. Available to collaborate with teams locally and globally on custom requirements.
+                        <strong className="text-gray-400">Note:</strong> Every engagement is customized around your required features, deliverables, and growth targets. Book a strategy call to get a tailored roadmap.
                     </p>
                 </motion.div>
 
