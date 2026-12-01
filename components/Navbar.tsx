@@ -7,8 +7,8 @@ import { Menu, X } from "lucide-react";
 
 const navLinks = [
     { name: "Services", href: "/#services" },
+    { name: "AI Automation", href: "/#ai-automation" },
     { name: "Our Work", href: "/#work" },
-    { name: "Process", href: "/#process" },
     { name: "Packages", href: "/#packages" },
     { name: "FAQs", href: "/#faq" },
     { name: "Contact", href: "/#contact" },
@@ -65,6 +65,9 @@ export default function Navbar() {
 
                 {/* Mobile Nav Toggle */}
                 <button
+                    type="button"
+                    aria-label={isOpen ? "Close navigation menu" : "Open navigation menu"}
+                    aria-expanded={isOpen}
                     className="md:hidden text-gray-300 hover:text-white"
                     onClick={() => setIsOpen(!isOpen)}
                 >

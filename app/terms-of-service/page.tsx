@@ -1,5 +1,14 @@
+import type { Metadata } from "next";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+
+export const metadata: Metadata = {
+  title: "Terms of Service",
+  description: "Terms of Service for Scalix Labs (scalixlabs.in) governing website access, intellectual property, and service agreements.",
+  alternates: {
+    canonical: "https://www.scalixlabs.in/terms-of-service",
+  },
+};
 
 export default function TermsOfService() {
   return (

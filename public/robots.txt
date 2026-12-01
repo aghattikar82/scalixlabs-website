@@ -1,10 +1,11 @@
-# Scalix Labs - www.scalixlabs.in
-# Welcome AI and search engine crawlers
+# Scalix Labs - https://www.scalixlabs.in
+# Welcome Search Engine and AI/LLM Crawlers
 
 User-agent: *
 Allow: /
+Disallow: /api/
 
-# Explicitly welcome AI crawlers
+# OpenAI / ChatGPT Crawlers
 User-agent: GPTBot
 Allow: /
 
@@ -14,22 +15,44 @@ Allow: /
 User-agent: ChatGPT-User
 Allow: /
 
+# Google Search & AI Crawlers
+User-agent: Googlebot
+Allow: /
+
 User-agent: Google-Extended
 Allow: /
 
+# Perplexity Crawlers
 User-agent: PerplexityBot
 Allow: /
 
+User-agent: Perplexity-User
+Allow: /
+
+# Anthropic / Claude Crawlers
 User-agent: ClaudeBot
 Allow: /
 
-User-agent: Bingbot
+User-agent: Claude-Web
 Allow: /
 
 User-agent: anthropic-ai
 Allow: /
 
+# Microsoft / Bing / Meta / Apple / DuckDuckGo Crawlers
+User-agent: Bingbot
+Allow: /
+
 User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: Amazonbot
 Allow: /
 
 Sitemap: https://www.scalixlabs.in/sitemap.xml

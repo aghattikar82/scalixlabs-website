@@ -61,7 +61,7 @@ export default function Contact() {
                             Ready to <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-cyan-400">Scale?</span>
                         </h2>
                         <p className="text-xl text-gray-400 mb-10 leading-relaxed">
-                            Book a strategy call to see how Scalix Labs can engineer your next website, custom software, or acquisition system. We collaborate with companies ready to scale.
+                            Book a strategy call to see how Scalix Labs can engineer your next website, custom software, AI automation workflow, or SEO/GEO growth system.
                         </p>
 
                         <div className="glass-card p-8 rounded-3xl border-primary/20 relative overflow-hidden">
@@ -177,6 +177,7 @@ export default function Contact() {
                                         <option className="bg-[#0B1426] text-white">₹50k - ₹2L</option>
                                         <option className="bg-[#0B1426] text-white">₹2L - ₹5L</option>
                                         <option className="bg-[#0B1426] text-white">₹5L+</option>
+                                        <option className="bg-[#0B1426] text-white">AI Automation for SMBs</option>
                                         <option className="bg-[#0B1426] text-white">Custom Software Project</option>
                                     </select>
                                 </div>

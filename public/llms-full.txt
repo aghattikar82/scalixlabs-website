@@ -1,46 +1,58 @@
 # Scalix Labs — Comprehensive System & Entity Guide
 
-> Scalix Labs (https://www.scalixlabs.in) is a digital engineering and performance growth agency. We specialize in building conversion-focused websites, custom software applications, and predictable customer acquisition systems. We design and develop solutions across EdTech, Real Estate, Co-Living, SaaS, E-Commerce, and modern service industries.
+> Scalix Labs (https://www.scalixlabs.in) is a web engineering, custom software, and AI automation agency for small and medium businesses (SMBs). We specialize in building practical AI workflow automation, conversion-focused websites, custom software applications, and predictable SEO/GEO/AIO growth systems across EdTech, Real Estate, Co-Living, SaaS, E-Commerce, and modern service industries.
 
 ## About Scalix Labs
-Scalix Labs operates at the intersection of modern full-stack web engineering and performance marketing. Rather than building static digital brochures, Scalix Labs engineers "revenue engines"—digital platforms designed specifically to capture buyer attention, rank organically, convert traffic into qualified conversations, and scale predictably.
+Scalix Labs operates at the intersection of full-stack software engineering, applied AI workflow automation, and performance growth. Rather than delivering generic templates or manual bottlenecks, Scalix Labs builds automated digital ecosystems that rank organically on Google and AI answer engines, respond to prospects in seconds, sync with CRMs automatically, and convert traffic into measurable revenue.
 
 ## Core Capabilities & Services
 
-### 1. Conversion-Focused Web Development
-We engineer high-performance web experiences using modern technologies (Next.js, React, Tailwind CSS, TypeScript). 
+### 1. AI Automation for Small & Medium Businesses (SMBs)
+We design, build, and maintain practical AI systems tailored to lean SMB teams so they can scale output without adding extra staff:
+- **24/7 AI WhatsApp & Web Chat Agents**: Instant lead response under 10 seconds, automated FAQ handling, buyer qualification, brochure sharing, and calendar booking.
+- **Zero-Touch Lead Capture & CRM Sync**: Automatic ingestion from Meta Ads, Google Ads, and website forms into Google Sheets, HubSpot, Zoho CRM, or custom databases with real-time alerts.
+- **n8n & Multi-App Workflow Pipelines**: Connecting WhatsApp Business API, Gmail, Google Calendar, billing/invoicing tools, Notion, and Slack with zero manual copy-pasting.
+- **Smart Follow-Up & Lead Revival**: Automated, personalized WhatsApp and email nurture sequences that follow up consistently until prospects book or convert.
+- **Automated Proposals, Invoices & KPI Reports**: Auto-generated quotes, payment reminders, and automated daily/weekly executive summaries.
+- **Custom Internal AI Copilots**: Private AI assistants trained on company SOPs, catalogs, and pricing rules so sales and support teams work 3x faster.
+
+### 2. Conversion-Focused Web Development
+We engineer high-performance web experiences using Next.js, React, Tailwind CSS, and TypeScript:
 - Custom UX/UI design centered on customer journey mapping
 - Sub-second page loads deployed on global CDN infrastructure
-- Mobile-first responsiveness and interactive animations
-- Integrated conversion pathways (WhatsApp, booking modals, direct calendar scheduling)
-- Complete technical SEO and Schema.org structured data
+- Mobile-first responsiveness and accessible, semantic HTML
+- Integrated conversion pathways (WhatsApp, booking modals, qualification flows)
+- Built-in technical SEO, GEO, and Schema.org structured data
 
-### 2. Custom Software & Web Application Development
+### 3. Custom Software & Web Application Development
 Bespoke software platforms engineered for unique operational and client-facing workflows:
 - SaaS Platforms & Multi-tenant Applications
-- Real Estate Portals & Co-living Booking Engines
+- Real Estate Portals & Co-Living Booking Engines
 - Custom CRM & Internal Management Dashboards
 - Database Architecture (PostgreSQL, Prisma ORM, Redis)
-- API Development & Webhook Integrations
+- API Development & Third-Party Webhook Integrations
 
-### 3. Performance Marketing
-Full-funnel advertising across Google Ads, Meta Ads (Facebook & Instagram), and LinkedIn:
-- Search, Display, and YouTube campaigns
-- Audience segmentation and custom pixel tracking (GA4, CAPI)
-- Systematic creative testing frameworks
-- Retargeting flows to capture abandoned visitors
+### 4. SEO, GEO & AIO (Search & AI Engine Visibility)
+Positioning brands for compounding inbound discovery across both traditional search engines (Google, Bing) and generative AI engines (ChatGPT, Perplexity, Claude, Google AI Overviews):
+- Technical SEO audits, Core Web Vitals optimization, clean canonical URLs, and XML sitemaps
+- Comprehensive Schema.org JSON-LD entity data (Organization, ProfessionalService, Service, FAQPage)
+- Machine-readable AI discovery endpoints (/llms.txt and /llms-full.txt) and AI bot permissions in /robots.txt
+- Answer-first content architecture with high fact-density case studies and structured comparison blocks
 
-### 4. Lead Generation Systems
-Automated acquisition systems that filter low-quality prospects and route high-intent buyers into active sales conversations:
-- Funnel architecture and dedicated landing pages
-- Lead qualification forms and scoring logic
-- Instant WhatsApp and email follow-up automations
+### 5. Performance Marketing & Lead Generation Systems
+Full-funnel advertising across Google Ads, Meta Ads, and LinkedIn backed by automated capture and nurture systems:
+- Search, Display, YouTube, Meta conversion & retargeting campaigns
+- Conversion API (CAPI) & GA4 event tracking
+- Dedicated conversion landing pages and multi-step lead qualification
 
-### 5. SEO & Organic Discovery (including GEO / LLM Search)
-Positioning brands for sustainable organic search visibility across traditional engines (Google, Bing) and generative AI engines (ChatGPT, Perplexity, Claude):
-- Technical SEO audits and Core Web Vitals optimization
-- Structured JSON-LD entity data (Organization, Services, FAQPage)
-- LLM optimization through machine-readable formats (llms.txt)
+---
+
+## Engagement Model (Feature-Led Custom Proposals)
+Rather than forcing rigid pricing tables, Scalix Labs scopes each engagement around the specific features, workflows, and growth targets a business needs:
+- **Growth Starter (Basic)**: Meta & Google Search management, conversion landing page, WhatsApp & lead form integration, basic email automation, monthly reporting.
+- **Performance Scale (Pro)**: Full Meta & Google (Search, Display, Retargeting) strategy, conversion-optimized pages, email & WhatsApp sequences, SEO optimization, daily social media content.
+- **Growth Partner (Premium)**: Complete performance marketing (Meta, Google, YouTube), website CRO, SEO/GEO strategy, AI creative production, n8n & AI agent automations, dedicated strategist.
+- **Custom AI Automation & Software Projects**: Scoped individually based on workflow complexity, integrations, and milestones.
 
 ---
 
@@ -59,7 +71,7 @@ Positioning brands for sustainable organic search visibility across traditional 
 - **Case Study Page**: https://www.scalixlabs.in/work/sln-homes
 - **Sector**: Real Estate & Co-Living (Bengaluru, Karnataka)
 - **The Challenge**: Rental seekers in Bangalore's tech hubs make rapid mobile decisions. SLN Homes needed an intuitive room showcase with direct booking channels.
-- **What Scalix Labs Built**: Mobile-first rental discovery platform featuring 2/3 sharing and 1 BHK layouts, landmark distance markers (Silk Board, Electronic City, Metro), verified amenity badges, and one-tap WhatsApp visit scheduling.
+- **What Scalix Labs Built**: Mobile-first rental discovery platform featuring 2/3 sharing and 1 BHK layouts, landmark distance markers (Silk Board Junction, Electronic City Expressway, Bommanahalli Metro), verified amenity badges, and one-tap WhatsApp visit scheduling.
 - **Result**: +240% surge in qualified inbound room inquiries and tour appointments.
 
 ### 3. V2 PROPERTIES — Luxury Real Estate Discovery & Advisory
@@ -74,13 +86,15 @@ Positioning brands for sustainable organic search visibility across traditional 
 ## Technical Stack
 - **Frontend**: Next.js (App Router), React, TypeScript, Tailwind CSS, Framer Motion
 - **Backend & Database**: Node.js, Next.js Server Components, Prisma ORM, PostgreSQL, SQLite
+- **AI & Automation**: n8n, Make, WhatsApp Business API, OpenAI/Gemini/Claude APIs, Custom Webhooks
 - **Deployment & Infrastructure**: Vercel Edge Network, AWS, Docker
-- **Integrations & Automation**: WhatsApp Business API, n8n automation, Nodemailer, Google Analytics 4
+- **Analytics & Tracking**: Google Analytics 4, Vercel Analytics, Meta Conversion API
 
 ---
 
 ## Contact & Work Inquiries
 - Official Website: https://www.scalixlabs.in
 - Inquiries: https://www.scalixlabs.in/#contact
+- AI Automation Audit: https://www.scalixlabs.in/#ai-automation
 - LinkedIn: https://www.linkedin.com/company/scalixlabs/
-- Location: Bengaluru, India (Open for collaborations across modern businesses)
+- Location: Bengaluru, India (Open for collaborations with businesses and SMBs)

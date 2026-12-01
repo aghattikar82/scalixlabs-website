@@ -58,13 +58,14 @@ export default function Calculator() {
                         className="glass-card p-8 rounded-3xl"
                     >
                         <div className="flex justify-between items-center mb-6">
-                            <label className="text-white font-medium text-lg">Monthly Ad Budget</label>
+                            <label htmlFor="ad-budget-slider" className="text-white font-medium text-lg">Monthly Ad Budget</label>
                             <span className="text-2xl font-bold text-primary font-heading">
                                 ₹{budget.toLocaleString("en-IN")}
                             </span>
                         </div>
 
                         <input
+                            id="ad-budget-slider"
                             type="range"
                             min="10000"
                             max="1000000"

@@ -18,7 +18,7 @@ export default function Footer() {
                             Scalix<span className="text-gray-400">Labs</span>
                         </Link>
                         <p className="text-gray-400 max-w-sm mb-8 leading-relaxed">
-                            We build conversion-focused websites, custom software, and scalable acquisition engines for modern businesses and tech-driven companies.
+                            We build conversion-focused websites, custom software, and AI automation systems for small and medium businesses engineered to rank, automate, and scale.
                         </p>
                         <div className="flex flex-wrap items-center gap-3">
                             {/* 1. LinkedIn */}
@@ -55,11 +55,11 @@ export default function Footer() {
                     <div>
                         <h4 className="text-white font-semibold mb-6">Services</h4>
                         <ul className="space-y-4">
+                            <li><Link href="/#ai-automation" className="text-gray-400 hover:text-white transition-colors">AI Automation (SMBs)</Link></li>
                             <li><Link href="/#services" className="text-gray-400 hover:text-white transition-colors">Web Development</Link></li>
                             <li><Link href="/#services" className="text-gray-400 hover:text-white transition-colors">Custom Software</Link></li>
+                            <li><Link href="/#services" className="text-gray-400 hover:text-white transition-colors">SEO, GEO &amp; AIO Growth</Link></li>
                             <li><Link href="/#services" className="text-gray-400 hover:text-white transition-colors">Performance Marketing</Link></li>
-                            <li><Link href="/#services" className="text-gray-400 hover:text-white transition-colors">SEO & Organic Growth</Link></li>
-                            <li><Link href="/#services" className="text-gray-400 hover:text-white transition-colors">Lead Gen Systems</Link></li>
                         </ul>
                     </div>
 

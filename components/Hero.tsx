@@ -24,7 +24,6 @@ export default function Hero() {
             <div className="absolute inset-0 z-0">
                 <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-primary/20 blur-[120px] rounded-full mix-blend-screen" />
                 <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-growth/20 blur-[120px] rounded-full mix-blend-screen" />
-                <div className="absolute inset-0 bg-[url('/noise.png')] opacity-[0.03] mix-blend-overlay" />
 
                 {/* Animated Particles */}
                 <div className="absolute inset-0 overflow-hidden pointer-events-none">
@@ -59,7 +58,7 @@ export default function Hero() {
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-card mb-8 border border-primary/30"
                     >
                         <Sparkles className="w-4 h-4 text-growth" />
-                        <span className="text-sm font-medium text-gray-300">Modern Digital Growth & Custom Software Engineering</span>
+                        <span className="text-sm font-medium text-gray-300">Web Engineering, AI Automation &amp; Digital Growth</span>
                     </motion.div>
 
                     <motion.h1
@@ -69,19 +68,18 @@ export default function Hero() {
                         style={{
                             transform: `translate(${mousePosition.x * -0.5}px, ${mousePosition.y * -0.5}px)`
                         }}
-                        className="text-6xl md:text-8xl font-heading font-extrabold tracking-tight text-transparent bg-clip-text bg-gradient-to-b from-white to-white/60 mb-6 drop-shadow-2xl"
+                        className="mb-8"
                     >
-                        Scalix Labs
+                        <span className="block text-6xl md:text-8xl font-heading font-extrabold tracking-tight text-transparent bg-clip-text bg-gradient-to-b from-white to-white/60 mb-5 drop-shadow-2xl">
+                            Scalix Labs
+                        </span>
+                        <span className="block text-2xl sm:text-3xl md:text-5xl font-bold tracking-tight text-gray-300">
+                            Websites. Custom Software.{" "}
+                            <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-cyan-400 to-growth">
+                                AI Automation.
+                            </span>
+                        </span>
                     </motion.h1>
-
-                    <motion.h2
-                        initial={{ opacity: 0, y: 30 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
-                        className="text-3xl md:text-5xl font-bold tracking-tight text-gray-300 mb-8"
-                    >
-                        Web Development. Custom Software. <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-cyan-400">Digital Growth.</span>
-                    </motion.h2>
 
                     <motion.p
                         initial={{ opacity: 0 }}
@@ -89,7 +87,7 @@ export default function Hero() {
                         transition={{ duration: 0.8, delay: 0.4 }}
                         className="text-lg md:text-xl text-gray-400 max-w-3xl mb-12 leading-relaxed"
                     >
-                        We build high-performance websites, custom web applications, and scalable growth systems that turn traffic into qualified revenue. Open for collaborations across EdTech, Real Estate, SaaS, and modern businesses.
+                        We build high-performance websites, custom software, and practical AI automation systems for small and medium businesses—engineered to rank on search and AI engines, automate operations, and turn traffic into qualified revenue.
                     </motion.p>
 
                     <motion.div
@@ -133,11 +131,11 @@ export default function Hero() {
                         </div>
                         <div className="flex items-center gap-2">
                             <div className="w-2 h-2 rounded-full bg-primary animate-pulse" />
-                            <span>150% Avg. Client Growth</span>
+                            <span>SMB AI Workflow Automation</span>
                         </div>
                         <div className="flex items-center gap-2">
                             <div className="w-2 h-2 rounded-full bg-cyan-400 animate-pulse" />
-                            <span>Next.js & Cloud Architecture</span>
+                            <span>SEO, GEO &amp; Next.js Architecture</span>
                         </div>
                     </motion.div>
                 </div>

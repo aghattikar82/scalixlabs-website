@@ -1,12 +1,21 @@
+import type { Metadata } from "next";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+
+export const metadata: Metadata = {
+  title: "Privacy Policy",
+  description: "Privacy Policy for Scalix Labs (scalixlabs.in). Learn how we collect, use, and protect your personal information.",
+  alternates: {
+    canonical: "https://www.scalixlabs.in/privacy-policy",
+  },
+};
 
 export default function PrivacyPolicy() {
   return (
     <main className="min-h-screen bg-[#020817] text-gray-200">
       <Navbar />
       <div className="pt-32 pb-20 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
-        <h1 className="text-4xlmd:text-5xl font-bold text-white mb-8">Privacy Policy</h1>
+        <h1 className="text-4xl md:text-5xl font-bold text-white mb-8">Privacy Policy</h1>
         
         <div className="space-y-8 text-gray-300 leading-relaxed">
           <section>

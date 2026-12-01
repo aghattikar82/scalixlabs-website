@@ -2,15 +2,42 @@
 
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Target, Users, Monitor, TrendingUp, Share2, Sparkles, X, CheckCircle2, ArrowRight, Code2 } from "lucide-react";
+import { Target, Users, Monitor, TrendingUp, Share2, Sparkles, X, CheckCircle2, ArrowRight, Code2, Bot } from "lucide-react";
 
 const services = [
+    {
+        id: "ai-automation-smb",
+        title: "AI Automation for Small & Medium Businesses",
+        subtitle: "24/7 AI Agents, Workflow Automation & CRM Sync",
+        shortDesc: "Eliminate manual busywork and respond to leads in seconds. We build AI WhatsApp agents, n8n workflows, CRM automations, and custom AI copilots built specifically for SMBs.",
+        description: "Small and medium businesses lose hours every day to manual lead follow-ups, spreadsheet entry, and repetitive operational tasks. We design practical AI automation workflows that qualify leads on WhatsApp and web chat, sync directly with your CRM, automate follow-ups, and generate reports—saving 15+ hours a week.",
+        icon: Bot,
+        color: "from-cyan-400 to-emerald-500",
+        textColor: "text-cyan-400",
+        featured: true,
+        implementTitle: "What we automate:",
+        implementItems: [
+            "24/7 AI WhatsApp & Website Chat Agents",
+            "Automated Lead Capture & CRM Sync (HubSpot, Zoho, Sheets)",
+            "n8n, Make & API Workflow Pipelines",
+            "Smart WhatsApp & Email Follow-Up Sequences",
+            "Automated Quote, Invoice & KPI Reporting",
+            "Custom Internal AI Copilots Trained on Your SOPs"
+        ],
+        focusTitle: "SMB Impact:",
+        focusItems: [
+            "Respond to leads in under 10 seconds.",
+            "Save 15+ hours weekly per team.",
+            "Scale output without adding headcount."
+        ],
+        closingLine: "Enterprise-grade AI automation engineered for lean, fast-moving businesses."
+    },
     {
         id: "conversion-websites",
         title: "Web Development",
         subtitle: "High-Performance Websites Engineered for Revenue",
-        shortDesc: "Conversion-focused websites built with Next.js, React, and modern frameworks. Designed to rank, load fast, and convert visitors into customers.",
-        description: "Your website should convert — not just look good. We build performance-driven websites designed to capture attention instantly, guide visitors toward action, reduce drop-off, and improve conversion rates. Every site is built with SEO-ready architecture and blazing-fast performance.",
+        shortDesc: "Conversion-focused websites built with Next.js, React, and modern frameworks. Designed to rank on search & AI engines, load sub-second, and convert visitors.",
+        description: "Your website should convert — not just look good. We build performance-driven websites designed to capture attention instantly, guide visitors toward action, reduce drop-off, and improve conversion rates. Every site is built with technical SEO, GEO, AIO readiness, and blazing-fast performance.",
         icon: Monitor,
         color: "from-purple-500 to-fuchsia-600",
         textColor: "text-purple-400",
@@ -20,7 +47,7 @@ const services = [
             "Next.js / React Development",
             "Mobile-First Responsive Architecture",
             "High-Speed Performance Optimization",
-            "SEO-Ready Structure & Schema Markup",
+            "SEO, GEO & Schema.org Markup Built In",
             "Lead Capture & CRM Integration",
             "Analytics & Event Tracking Setup",
             "Deployment on Global CDN (Vercel/AWS)"
@@ -112,28 +139,27 @@ const services = [
     },
     {
         id: "seo-growth",
-        title: "SEO & Organic Growth",
-        subtitle: "Long-Term Authority & Sustainable Traffic",
-        shortDesc: "Dominate search results with technical SEO and content architectures that build sustainable inbound traffic.",
-        description: "Paid ads drive speed. SEO builds long-term dominance. We design search visibility systems that position your brand in front of high-intent audiences consistently — including optimization for AI search engines and LLM recommendations.",
+        title: "SEO, GEO & AIO Growth",
+        subtitle: "Rank on Google, ChatGPT, Perplexity & AI Search",
+        shortDesc: "Dominate traditional search and generative AI answers with technical SEO, Schema.org structured data, llms.txt, and answer-first content architecture.",
+        description: "Paid ads drive speed. SEO, GEO (Generative Engine Optimization), and AIO (AI Optimization) build compounding inbound visibility. We structure your site so both Google Search and AI assistants like ChatGPT, Claude, and Perplexity understand, trust, and recommend your brand.",
         icon: TrendingUp,
         color: "from-orange-400 to-red-500",
         textColor: "text-orange-400",
         implementTitle: "Our approach:",
         implementItems: [
-            "Technical SEO Audits",
-            "On-Page Optimization",
-            "Keyword Mapping & Content Strategy",
-            "Schema Markup & Structured Data",
-            "AI/LLM Search Optimization (GEO)",
-            "Authority Building Framework",
-            "Performance Tracking & Analytics"
+            "Technical SEO Audits & Core Web Vitals",
+            "Schema.org JSON-LD Entity & FAQ Markup",
+            "AI Search & LLM Optimization (llms.txt + GEO)",
+            "Answer-First Content Architecture (AIO)",
+            "Keyword Mapping & Local Search Dominance",
+            "Authority Building & Performance Tracking"
         ],
         focusTitle: "Goal:",
         focusItems: [
-            "Increase qualified organic traffic.",
-            "Get recommended by AI search engines.",
-            "Reduce long-term dependency on paid ads."
+            "Rank higher on Google & Bing.",
+            "Get cited & recommended by AI engines.",
+            "Build compounding organic inbound traffic."
         ],
         closingLine: ""
     },
@@ -203,7 +229,7 @@ export default function Services() {
                         transition={{ delay: 0.1 }}
                         className="text-4xl md:text-5xl font-heading font-bold text-white mb-6"
                     >
-                        Everything You Need to <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-cyan-400">Build & Scale</span>
+                        Everything You Need to <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-cyan-400">Build, Automate &amp; Scale</span>
                     </motion.h2>
 
                     <motion.p
@@ -213,7 +239,7 @@ export default function Services() {
                         transition={{ delay: 0.2 }}
                         className="text-xl text-gray-400 max-w-3xl mx-auto"
                     >
-                        From custom websites and software to performance marketing and organic growth — we provide end-to-end digital solutions for businesses worldwide.
+                        From AI automation for small &amp; medium businesses to custom websites, software, and SEO/GEO growth systems — engineered for measurable ROI.
                     </motion.p>
                 </div>
 
@@ -224,24 +250,37 @@ export default function Services() {
                             initial={{ opacity: 0, y: 30 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
-                            transition={{ delay: index * 0.1 }}
+                            transition={{ delay: index * 0.08 }}
                             onClick={() => setActiveService(service.id)}
-                            className="group relative glass-card rounded-2xl p-8 cursor-pointer hover:border-primary/30 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl flex flex-col"
+                            className={`group relative glass-card rounded-2xl p-8 cursor-pointer hover:border-primary/30 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl flex flex-col ${
+                                service.featured
+                                    ? "md:col-span-2 lg:col-span-3 border-cyan-400/25 bg-gradient-to-r from-cyan-500/[0.06] via-primary/[0.04] to-transparent"
+                                    : ""
+                            }`}
                         >
-                            <div className={`absolute top-0 right-0 w-32 h-32 bg-gradient-to-br ${service.color} opacity-[0.05] blur-[30px] rounded-full pointer-events-none group-hover:opacity-[0.1] transition-opacity`} />
+                            <div className={`absolute top-0 right-0 w-32 h-32 bg-gradient-to-br ${service.color} opacity-[0.06] blur-[30px] rounded-full pointer-events-none group-hover:opacity-[0.14] transition-opacity`} />
 
-                            <div className="relative z-10 flex-grow">
-                                <div className={`w-12 h-12 rounded-xl bg-gradient-to-br ${service.color} bg-opacity-20 flex items-center justify-center mb-6 relative overflow-hidden`}>
-                                    <div className={`absolute inset-0 bg-gradient-to-br ${service.color} opacity-20`} />
-                                    <service.icon className="w-6 h-6 text-white relative z-10" />
+                            <div className={`relative z-10 flex-grow ${service.featured ? "lg:flex lg:items-center lg:justify-between lg:gap-10" : ""}`}>
+                                <div className={service.featured ? "lg:max-w-3xl" : ""}>
+                                    <div className="flex items-center gap-3 mb-6">
+                                        <div className={`w-12 h-12 rounded-xl bg-gradient-to-br ${service.color} bg-opacity-20 flex items-center justify-center relative overflow-hidden shrink-0`}>
+                                            <div className={`absolute inset-0 bg-gradient-to-br ${service.color} opacity-20`} />
+                                            <service.icon className="w-6 h-6 text-white relative z-10" />
+                                        </div>
+                                        {service.featured && (
+                                            <span className="px-3 py-1 rounded-full text-xs font-semibold bg-cyan-400/15 text-cyan-300 border border-cyan-400/30 uppercase tracking-wider">
+                                                Flagship for SMBs
+                                            </span>
+                                        )}
+                                    </div>
+                                    <h3 className="text-xl md:text-2xl font-bold text-white mb-3 group-hover:text-primary transition-colors">{service.title}</h3>
+                                    <p className="text-gray-400 text-sm md:text-base leading-relaxed">{service.shortDesc}</p>
                                 </div>
-                                <h3 className="text-xl font-bold text-white mb-3 group-hover:text-primary transition-colors">{service.title}</h3>
-                                <p className="text-gray-400 text-sm leading-relaxed">{service.shortDesc}</p>
-                            </div>
 
-                            <div className="mt-6 flex items-center gap-2 text-sm font-medium text-primary relative z-10 group-hover:gap-3 transition-all">
-                                <span>Learn More</span>
-                                <ArrowRight className="w-4 h-4" />
+                                <div className={`${service.featured ? "mt-6 lg:mt-0 shrink-0" : "mt-6"} flex items-center gap-2 text-sm font-medium text-primary relative z-10 group-hover:gap-3 transition-all`}>
+                                    <span>Learn More</span>
+                                    <ArrowRight className="w-4 h-4" />
+                                </div>
                             </div>
                         </motion.div>
                     ))}
@@ -270,6 +309,7 @@ export default function Services() {
 
                             <button
                                 onClick={() => setActiveService(null)}
+                                aria-label="Close service details"
                                 className="absolute top-6 right-6 p-2 rounded-full bg-white/5 hover:bg-white/10 text-gray-400 hover:text-white transition-colors z-20"
                             >
                                 <X className="w-5 h-5" />
@@ -300,7 +340,7 @@ export default function Services() {
                                     }}
                                     className="w-full sm:w-auto inline-flex items-center justify-center gap-2 py-3 px-6 rounded-lg bg-primary hover:bg-primary/90 text-white font-semibold transition-all shadow-[0_0_20px_rgba(37,99,235,0.4)] hover:shadow-[0_0_30px_rgba(37,99,235,0.6)] hover:-translate-y-1 text-sm text-center"
                                 >
-                                    Get a Free Quote
+                                    Get a Free Consultation
                                     <ArrowRight className="w-5 h-5" />
                                 </button>
                             </div>

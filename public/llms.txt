@@ -1,18 +1,20 @@
 # Scalix Labs
 
-> Scalix Labs is a web development and custom software engineering agency. We specialize in building high-performance, conversion-focused websites, custom web applications, SaaS platforms, and scalable digital growth systems using modern technologies like Next.js, React, Node.js, and cloud architectures. We collaborate with founders, startups, and enterprises across EdTech, Real Estate, Co-Living, E-Commerce, and modern tech sectors.
+> Scalix Labs is a web engineering, custom software, and AI automation agency serving small and medium businesses (SMBs) and modern enterprises. We specialize in practical AI workflow automation (AI WhatsApp agents, n8n pipelines, CRM sync), high-performance conversion websites (Next.js, React, Node.js), custom web applications, and SEO/GEO/AIO digital growth systems.
 
 ## Core Services
-- [Web Development](https://www.scalixlabs.in/#services): Conversion-focused websites built with Next.js, React, and modern frameworks. High-speed architecture optimized for search engines, mobile responsiveness, and lead capture.
+- [AI Automation for Small & Medium Businesses](https://www.scalixlabs.in/#ai-automation): 24/7 AI WhatsApp & web chat agents, automated lead capture & CRM sync (HubSpot, Zoho, Google Sheets), n8n/Make workflow pipelines, automated follow-ups, reporting automation, and custom internal AI copilots.
+- [Web Development](https://www.scalixlabs.in/#services): Conversion-focused websites built with Next.js, React, and modern frameworks. Engineered for sub-second speed, SEO/GEO/AIO visibility, mobile responsiveness, and lead capture.
 - [Custom Software Development](https://www.scalixlabs.in/#services): Bespoke web applications, SaaS platforms, CRM systems, real estate listing portals, and business tools tailored to specific operational requirements.
+- [SEO, GEO & AIO Growth](https://www.scalixlabs.in/#services): Technical SEO audits, Schema.org structured data, llms.txt & llms-full.txt implementation, answer-first content architecture, and local search dominance for ranking on Google and AI engines (ChatGPT, Perplexity, Claude).
 - [Performance Marketing](https://www.scalixlabs.in/#services): Structured acquisition advertising across Google, Meta, and LinkedIn designed to lower acquisition costs and scale ROI.
 - [Lead Generation Systems](https://www.scalixlabs.in/#services): Automated marketing funnels that capture high-intent inquiries and nurture them with WhatsApp and CRM integration.
-- [SEO & Organic Growth](https://www.scalixlabs.in/#services): Technical SEO audits, local search visibility, keyword mapping, schema markup, and authority building.
 
 ## Growth Packages (Custom Proposals)
 - **Growth Starter (Basic)**: Meta & Google Search campaigns, conversion-focused landing page, WhatsApp & lead form integration, basic email automation, and monthly reporting.
 - **Performance Scale (Pro)**: Full Meta & Google (Search, Display, Retargeting) strategy, multi-page conversion optimization, email & WhatsApp automation sequences, basic SEO, and daily social media content.
-- **Growth Partner (Premium)**: Full-funnel performance marketing (Meta, Google, YouTube), website CRO, SEO growth strategy, AI-powered creative production, n8n/AI automation workflows, and a dedicated growth strategist.
+- **Growth Partner (Premium)**: Full-funnel performance marketing (Meta, Google, YouTube), website CRO, SEO/GEO growth strategy, AI-powered creative production, n8n/AI automation workflows, and a dedicated growth strategist.
+- **Custom AI & Software Scopes**: Tailored proposals scoped around required business workflows, features, and milestones.
 
 ## Selected Case Studies
 - [YUKTA VERSE](https://www.scalixlabs.in/work/yuktaverse): AI & Technology Learning Platform. Built an end-to-end digital learning experience with custom program discovery, mentor trust architecture, and enrollment consultation funnels resulting in a 150% growth surge. Live at yuktaverse.com.
@@ -22,11 +24,12 @@
 ## Track Record & Outcomes
 - 4,500+ Qualified leads and inquiries generated for clients
 - 150% Average client growth rate
+- Under 10-second automated AI lead response times for SMB workflows
 - Sub-second performance & 99+ Lighthouse scores on Next.js platforms
 - Active collaborations across EdTech, Real Estate, Co-Living, SaaS, Healthcare, and B2B Services
 
 ## Technology Stack
-Next.js, React, TypeScript, Node.js, Tailwind CSS, Prisma, PostgreSQL, Vercel, Docker, n8n automation
+Next.js, React, TypeScript, Node.js, Tailwind CSS, Prisma, PostgreSQL, Vercel, Docker, n8n, Make, WhatsApp Business API, OpenAI/Gemini/Claude APIs
 
 ## Contact & Collaboration
 - Website: https://www.scalixlabs.in

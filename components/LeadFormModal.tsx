@@ -95,6 +95,8 @@ export default function LeadFormModal() {
                         <div className="absolute top-0 right-0 w-64 h-64 bg-primary/10 blur-[80px] rounded-full pointer-events-none" />
 
                         <button
+                            type="button"
+                            aria-label="Close consultation modal"
                             onClick={() => !isSubmitting && setIsOpen(false)}
                             className="absolute top-4 right-4 p-2 rounded-full hover:bg-white/5 text-gray-400 hover:text-white transition-colors z-10"
                         >

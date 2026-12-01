@@ -273,6 +273,8 @@ export default function PricingPopup({ isOpen, onClose, selectedPlan }: PricingP
                                 </p>
                             </div>
                             <button
+                                type="button"
+                                aria-label="Close application modal"
                                 onClick={onClose}
                                 className="w-10 h-10 rounded-full bg-white/5 hover:bg-white/10 flex items-center justify-center text-gray-400 hover:text-white transition-colors"
                             >

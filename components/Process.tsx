@@ -188,6 +188,8 @@ export default function Process() {
                             <div className={`absolute top-0 right-0 w-64 h-64 ${activeData.color} opacity-[0.15] blur-[80px] rounded-full pointer-events-none`} />
 
                             <button
+                                type="button"
+                                aria-label="Close process details"
                                 onClick={() => setActiveStep(null)}
                                 className="absolute top-6 right-6 p-2 rounded-full bg-white/5 hover:bg-white/10 text-gray-400 hover:text-white transition-colors"
                             >

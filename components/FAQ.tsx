@@ -1,21 +1,29 @@
 "use client";
 
 import { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion } from "framer-motion";
 import { ChevronDown, HelpCircle } from "lucide-react";
 
 const faqs = [
     {
         question: "What services does Scalix Labs offer?",
-        answer: "Scalix Labs offers comprehensive digital engineering and growth services including custom web development (using Next.js, React, and modern full-stack frameworks), custom software development (SaaS platforms, CRM systems, web applications), performance marketing (Google & Meta Ads), automated lead generation systems, and SEO & organic search growth. We collaborate with founders, startups, and established enterprises."
+        answer: "Scalix Labs offers AI automation for small and medium businesses (SMBs), custom web development using Next.js and React, custom software development (SaaS platforms, CRM systems, web portals), performance marketing across Google and Meta, automated lead generation systems, and SEO, GEO & AIO growth strategies."
+    },
+    {
+        question: "How does AI automation help small and medium businesses (SMBs)?",
+        answer: "We automate repetitive, time-consuming tasks for SMBs—including 24/7 AI WhatsApp and web chat agents, instant lead qualification, automatic CRM syncing (HubSpot, Zoho, Google Sheets), n8n multi-app workflows, automated follow-up sequences, and custom internal AI copilots. Most SMBs save 15+ hours per week and reply to leads in under 10 seconds."
+    },
+    {
+        question: "How does Scalix Labs optimize websites for SEO, GEO, and AIO?",
+        answer: "We engineer every site with technical SEO (semantic HTML, sub-second Next.js performance, clean canonicals, XML sitemaps), Generative Engine Optimization (GEO via llms.txt, llms-full.txt, AI bot permissions in robots.txt, and high fact-density case studies), and AI Optimization (AIO via complete Schema.org JSON-LD markup for Organizations, Services, and FAQs) so both Google Search and LLMs like ChatGPT, Perplexity, and Claude recommend your business."
     },
     {
         question: "What industries do you have experience in?",
         answer: "We have proven case studies and technical expertise across EdTech (e.g., YUKTA VERSE), Real Estate & Co-Living (e.g., SLN Homes Bengaluru, V2 Properties luxury residences), SaaS & tech platforms, E-Commerce, and B2B services."
     },
     {
-        question: "What technologies do you use for web and software development?",
-        answer: "We specialize in modern, production-grade technologies: Next.js and React for frontend architecture, TypeScript for rock-solid codebases, Node.js for backend APIs, Tailwind CSS for styling, Prisma ORM with PostgreSQL for databases, and Vercel/AWS for global CDN deployment. We also integrate automation tools and AI workflows."
+        question: "What technologies do you use for web, software, and AI automation?",
+        answer: "We specialize in Next.js, React, TypeScript, Node.js, Tailwind CSS, Prisma ORM, and PostgreSQL for web and custom software, deployed on Vercel or AWS. For AI automation, we build reliable pipelines using n8n, Make, WhatsApp Business API, OpenAI/Gemini/Claude APIs, and custom CRM webhooks."
     },
     {
         question: "Can you build custom platforms, portals, or real estate websites?",
@@ -23,20 +31,20 @@ const faqs = [
     },
     {
         question: "What results have your platforms achieved for clients?",
-        answer: "Our platforms are engineered for tangible business outcomes: YUKTA VERSE achieved an initial 150% growth surge in learner engagement, SLN Homes generated a +240% increase in inbound room inquiries and tour bookings with sub-second page speeds, and V2 Properties established an elite luxury real estate portal that captures high-intent investor prospects."
+        answer: "Our platforms are engineered for measurable business outcomes: YUKTA VERSE achieved a 150% growth surge in learner engagement, SLN Homes generated a +240% increase in inbound room inquiries and tour bookings with sub-second page speeds, and V2 Properties established a luxury real estate portal that captures high-intent investor prospects."
     },
     {
-        question: "How are your growth packages and development projects scoped?",
-        answer: "Every business has different goals, technical requirements, and timelines. Rather than forcing one-size-fits-all pricing, we offer feature-packed growth packages (Growth Starter, Performance Scale, and Growth Partner) plus custom software scopes. After a quick strategy call to understand the features you need, we provide a tailored roadmap and custom proposal."
+        question: "How are your growth packages and AI automation projects scoped?",
+        answer: "Every business has different goals, technical requirements, and timelines. Rather than forcing one-size-fits-all pricing, we offer feature-packed growth packages (Growth Starter, Performance Scale, and Growth Partner) alongside custom AI automation and software scopes. After a quick strategy call to understand the features you need, we provide a tailored roadmap and custom proposal."
     },
     {
         question: "How do we get started with Scalix Labs?",
-        answer: "You can book a free strategy call or fill out the contact form. We will review your goals, examine your current setup, and provide an actionable growth roadmap along with transparent scope and milestones."
+        answer: "You can book a free strategy call or fill out the contact form. We will review your goals, audit your current digital setup or manual workflows, and provide an actionable growth and automation roadmap along with transparent scope and milestones."
     }
 ];
 
 export default function FAQ() {
-    const [openIndex, setOpenIndex] = useState<number | null>(null);
+    const [openIndex, setOpenIndex] = useState<number | null>(0);
 
     return (
         <section id="faq" className="py-24 relative overflow-hidden bg-background border-t border-white/5">
@@ -71,49 +79,51 @@ export default function FAQ() {
                         transition={{ delay: 0.2 }}
                         className="text-lg text-gray-400 max-w-2xl mx-auto"
                     >
-                        Everything you need to know about partnering and engineering with Scalix Labs.
+                        Clear answers about AI automation for SMBs, custom web &amp; software engineering, and SEO/GEO/AIO growth with Scalix Labs.
                     </motion.p>
                 </div>
 
                 <div className="space-y-4">
-                    {faqs.map((faq, index) => (
-                        <motion.div
-                            key={index}
-                            initial={{ opacity: 0, y: 20 }}
-                            whileInView={{ opacity: 1, y: 0 }}
-                            viewport={{ once: true }}
-                            transition={{ delay: index * 0.05 }}
-                            className="glass-card rounded-2xl overflow-hidden hover:border-primary/20 transition-colors"
-                        >
-                            <button
-                                onClick={() => setOpenIndex(openIndex === index ? null : index)}
-                                className="w-full flex items-center justify-between p-6 text-left"
+                    {faqs.map((faq, index) => {
+                        const isOpen = openIndex === index;
+                        return (
+                            <motion.div
+                                key={index}
+                                initial={{ opacity: 0, y: 20 }}
+                                whileInView={{ opacity: 1, y: 0 }}
+                                viewport={{ once: true }}
+                                transition={{ delay: index * 0.04 }}
+                                className="glass-card rounded-2xl overflow-hidden hover:border-primary/20 transition-colors"
                             >
-                                <h3 className="text-base md:text-lg font-semibold text-white pr-4">{faq.question}</h3>
-                                <ChevronDown
-                                    className={`w-5 h-5 text-gray-400 shrink-0 transition-transform duration-300 ${
-                                        openIndex === index ? "rotate-180 text-primary" : ""
-                                    }`}
-                                />
-                            </button>
+                                <button
+                                    type="button"
+                                    aria-expanded={isOpen}
+                                    onClick={() => setOpenIndex(isOpen ? null : index)}
+                                    className="w-full flex items-center justify-between p-6 text-left"
+                                >
+                                    <h3 className="text-base md:text-lg font-semibold text-white pr-4">{faq.question}</h3>
+                                    <ChevronDown
+                                        className={`w-5 h-5 text-gray-400 shrink-0 transition-transform duration-300 ${
+                                            isOpen ? "rotate-180 text-primary" : ""
+                                        }`}
+                                    />
+                                </button>
 
-                            <AnimatePresence>
-                                {openIndex === index && (
-                                    <motion.div
-                                        initial={{ height: 0, opacity: 0 }}
-                                        animate={{ height: "auto", opacity: 1 }}
-                                        exit={{ height: 0, opacity: 0 }}
-                                        transition={{ duration: 0.3, ease: "easeInOut" }}
-                                        className="overflow-hidden"
-                                    >
+                                {/* Always kept in DOM for full HTML crawlability (SEO / GEO / AIO) */}
+                                <div
+                                    className={`grid transition-all duration-300 ease-in-out ${
+                                        isOpen ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"
+                                    }`}
+                                >
+                                    <div className="overflow-hidden">
                                         <div className="px-6 pb-6">
                                             <p className="text-gray-400 leading-relaxed text-sm md:text-base">{faq.answer}</p>
                                         </div>
-                                    </motion.div>
-                                )}
-                            </AnimatePresence>
-                        </motion.div>
-                    ))}
+                                    </div>
+                                </div>
+                            </motion.div>
+                        );
+                    })}
                 </div>
             </div>
         </section>
