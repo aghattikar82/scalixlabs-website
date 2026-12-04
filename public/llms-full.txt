@@ -8,13 +8,10 @@ Scalix Labs operates at the intersection of full-stack software engineering, app
 ## Core Capabilities & Services
 
 ### 1. AI Automation for Small & Medium Businesses (SMBs)
-We design, build, and maintain practical AI systems tailored to lean SMB teams so they can scale output without adding extra staff:
-- **24/7 AI WhatsApp & Web Chat Agents**: Instant lead response under 10 seconds, automated FAQ handling, buyer qualification, brochure sharing, and calendar booking.
-- **Zero-Touch Lead Capture & CRM Sync**: Automatic ingestion from Meta Ads, Google Ads, and website forms into Google Sheets, HubSpot, Zoho CRM, or custom databases with real-time alerts.
-- **n8n & Multi-App Workflow Pipelines**: Connecting WhatsApp Business API, Gmail, Google Calendar, billing/invoicing tools, Notion, and Slack with zero manual copy-pasting.
-- **Smart Follow-Up & Lead Revival**: Automated, personalized WhatsApp and email nurture sequences that follow up consistently until prospects book or convert.
-- **Automated Proposals, Invoices & KPI Reports**: Auto-generated quotes, payment reminders, and automated daily/weekly executive summaries.
-- **Custom Internal AI Copilots**: Private AI assistants trained on company SOPs, catalogs, and pricing rules so sales and support teams work 3x faster.
+Based on your unique business process, Scalix Labs helps small and medium businesses automate repetitive daily tasks so your team saves time and money without adding extra staff:
+- **Process Audit & Bottleneck Mapping**: We study how your business operates today to pinpoint repetitive manual work slowing your team down.
+- **Tailored AI Automation**: We design practical automations built strictly around your existing workflow and business tools.
+- **Time & Cost Savings**: Eliminate repetitive manual effort, reduce human errors, and let your team focus on high-value customers and growth.
 
 ### 2. Conversion-Focused Web Development
 We engineer high-performance web experiences using Next.js, React, Tailwind CSS, and TypeScript:
@@ -86,7 +83,7 @@ Rather than forcing rigid pricing tables, Scalix Labs scopes each engagement aro
 ## Technical Stack
 - **Frontend**: Next.js (App Router), React, TypeScript, Tailwind CSS, Framer Motion
 - **Backend & Database**: Node.js, Next.js Server Components, Prisma ORM, PostgreSQL, SQLite
-- **AI & Automation**: n8n, Make, WhatsApp Business API, OpenAI/Gemini/Claude APIs, Custom Webhooks
+- **AI & Automation**: Custom process-driven workflow automation built around client systems
 - **Deployment & Infrastructure**: Vercel Edge Network, AWS, Docker
 - **Analytics & Tracking**: Google Analytics 4, Vercel Analytics, Meta Conversion API
 

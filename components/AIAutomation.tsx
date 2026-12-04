@@ -4,92 +4,62 @@ import { motion } from "framer-motion";
 import {
     Bot,
     Workflow,
-    MessageSquareText,
-    DatabaseZap,
     Clock,
-    FileSpreadsheet,
+    PiggyBank,
+    SearchCheck,
     ArrowRight,
-    CheckCircle2,
-    Sparkles
+    Sparkles,
+    Repeat
 } from "lucide-react";
 
-const automationSolutions = [
+const processSteps = [
     {
-        icon: MessageSquareText,
-        title: "24/7 AI WhatsApp & Web Chat Agents",
+        icon: SearchCheck,
+        step: "Step 01",
+        title: "Understand Your Process",
         description:
-            "Reply to every customer inquiry in seconds—even after hours. Our AI agents answer FAQs, qualify buyer intent, share brochures, and book strategy calls automatically.",
-        tag: "Instant Lead Response",
-        color: "text-emerald-400",
-        bg: "bg-emerald-500/10"
-    },
-    {
-        icon: DatabaseZap,
-        title: "Zero-Touch Lead Capture & CRM Sync",
-        description:
-            "Automatically route leads from Meta Ads, Google Ads, and your website straight into Google Sheets, HubSpot, Zoho, or custom CRMs with instant team notifications.",
-        tag: "Zero Manual Entry",
-        color: "text-blue-400",
-        bg: "bg-blue-500/10"
-    },
-    {
-        icon: Workflow,
-        title: "n8n & Multi-App Workflow Pipelines",
-        description:
-            "Connect WhatsApp, Gmail, calendars, payment gateways, and project trackers into reliable end-to-end automations that eliminate repetitive daily busywork.",
-        tag: "End-to-End Pipelines",
-        color: "text-purple-400",
-        bg: "bg-purple-500/10"
-    },
-    {
-        icon: Clock,
-        title: "Smart Follow-Up & Lead Revival",
-        description:
-            "Never lose a warm lead again. Automated WhatsApp and email nurture sequences follow up politely at the right intervals until prospects book or convert.",
-        tag: "Higher Conversions",
+            "We start by mapping how your business operates day to day—where leads come in, how inquiries are handled, and which repetitive tasks consume your team's time.",
         color: "text-cyan-400",
         bg: "bg-cyan-500/10"
     },
     {
-        icon: FileSpreadsheet,
-        title: "Automated Proposals, Invoices & KPI Reports",
+        icon: Workflow,
+        step: "Step 02",
+        title: "Tailored AI Automation",
         description:
-            "Generate custom quotes, send payment reminders, and deliver automated daily or weekly revenue and lead dashboards directly to founders on WhatsApp or Slack.",
-        tag: "Save 15+ Hrs/Week",
-        color: "text-amber-400",
-        bg: "bg-amber-500/10"
+            "Based on your exact workflow, we build custom AI automations around the way your team already works—removing manual steps without forcing you to change everything.",
+        color: "text-primary",
+        bg: "bg-primary/10"
     },
     {
-        icon: Bot,
-        title: "Custom AI Copilots for Your Team",
+        icon: PiggyBank,
+        step: "Step 03",
+        title: "Save Time & Money",
         description:
-            "Private AI assistants trained on your company SOPs, product catalog, and service guidelines so your sales and support staff resolve queries 3x faster.",
-        tag: "Tailored to Your Data",
-        color: "text-pink-400",
-        bg: "bg-pink-500/10"
+            "Repetitive work runs reliably in the background, reducing operational costs, cutting manual errors, and freeing your team to focus on customers and revenue.",
+        color: "text-growth",
+        bg: "bg-emerald-500/10"
     }
 ];
 
-const smbComparisons = [
+const benefits = [
     {
-        area: "Lead Response Speed",
-        manual: "Hours or next day — high drop-off",
-        automated: "Under 10 seconds, 24/7/365"
+        icon: Repeat,
+        title: "Eliminate Repetitive Work",
+        description:
+            "Whether it is handling routine inquiries, moving data between tools, or sending regular updates, we automate the repetitive tasks slowing your team down."
     },
     {
-        area: "CRM & Sheet Updates",
-        manual: "Manual copy-paste prone to errors",
-        automated: "100% real-time automated sync"
+        icon: Clock,
+        title: "Reclaim Your Team's Time",
+        description:
+            "Stop spending productive hours on manual follow-ups and admin busywork so your staff can focus on closing deals and serving clients."
     },
     {
-        area: "Prospect Follow-Ups",
-        manual: "Inconsistent after 1–2 calls",
-        automated: "Automated multi-step WhatsApp & email nurture"
-    },
-    {
-        area: "Team Productivity",
-        manual: "Staff stuck on repetitive admin tasks",
-        automated: "15+ hours saved weekly per team"
+        icon: Bot,
+        title: "Built Around Your Business",
+        description:
+            "Every small and medium business runs differently. We design AI automation strictly around your process, goals, and budget."
     }
 ];
 
@@ -105,7 +75,7 @@ export default function AIAutomation() {
             <div className="absolute bottom-1/4 right-0 w-96 h-96 bg-primary/10 blur-[140px] rounded-full pointer-events-none" />
 
             <div className="container mx-auto px-6 max-w-7xl relative z-10">
-                {/* Header with Answer-First GEO/AIO Copy */}
+                {/* Header */}
                 <div className="text-center max-w-4xl mx-auto mb-16">
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
@@ -126,9 +96,9 @@ export default function AIAutomation() {
                         transition={{ delay: 0.1 }}
                         className="text-4xl md:text-5xl font-heading font-bold text-white mb-6 leading-tight"
                     >
-                        Automate Busywork. Convert Leads{" "}
+                        Automate Repetitive Work.{" "}
                         <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-primary to-growth">
-                            24/7 with AI.
+                            Save Time &amp; Money.
                         </span>
                     </motion.h2>
 
@@ -139,19 +109,19 @@ export default function AIAutomation() {
                         transition={{ delay: 0.2 }}
                         className="text-lg md:text-xl text-gray-300 leading-relaxed"
                     >
-                        Scalix Labs builds practical, ROI-focused AI automation systems for small and medium businesses (SMBs). From AI WhatsApp agents and automated CRM syncing to custom n8n workflows, we help lean teams operate with enterprise speed—without adding headcount.
+                        Based on your unique business process, Scalix Labs helps small and medium businesses automate repetitive daily tasks—saving your team valuable time and reducing operational costs without adding extra staff.
                     </motion.p>
                 </div>
 
-                {/* 6 Solution Cards */}
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
-                    {automationSolutions.map((item, idx) => (
+                {/* 3-Step Process Cards */}
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+                    {processSteps.map((item, idx) => (
                         <motion.article
                             key={idx}
                             initial={{ opacity: 0, y: 24 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
-                            transition={{ delay: idx * 0.08 }}
+                            transition={{ delay: idx * 0.1 }}
                             className="glass-card rounded-2xl p-8 border border-white/10 hover:border-cyan-400/30 transition-all duration-300 flex flex-col justify-between group"
                         >
                             <div>
@@ -159,8 +129,8 @@ export default function AIAutomation() {
                                     <div className={`w-12 h-12 rounded-xl ${item.bg} flex items-center justify-center group-hover:scale-110 transition-transform`}>
                                         <item.icon className={`w-6 h-6 ${item.color}`} />
                                     </div>
-                                    <span className="px-3 py-1 rounded-full text-[11px] font-semibold bg-white/5 text-gray-300 border border-white/10">
-                                        {item.tag}
+                                    <span className="px-3 py-1 rounded-full text-xs font-semibold bg-white/5 text-gray-300 border border-white/10">
+                                        {item.step}
                                     </span>
                                 </div>
 
@@ -175,60 +145,49 @@ export default function AIAutomation() {
                     ))}
                 </div>
 
-                {/* Structured Comparison Block (High Fact-Density for Visitors & AI Answer Engines) */}
+                {/* Benefits & CTA Panel */}
                 <motion.div
                     initial={{ opacity: 0, y: 24 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
-                    className="rounded-3xl bg-white/[0.02] border border-white/10 p-8 md:p-10 mb-12"
+                    className="rounded-3xl bg-white/[0.02] border border-white/10 p-8 md:p-10"
                 >
-                    <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6 mb-8">
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8 pb-8 border-b border-white/10">
+                        {benefits.map((benefit, idx) => (
+                            <div key={idx} className="flex items-start gap-4">
+                                <div className="w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center shrink-0 mt-0.5">
+                                    <benefit.icon className="w-5 h-5 text-cyan-400" />
+                                </div>
+                                <div>
+                                    <h3 className="text-base font-bold text-white mb-1.5">{benefit.title}</h3>
+                                    <p className="text-gray-400 text-sm leading-relaxed">{benefit.description}</p>
+                                </div>
+                            </div>
+                        ))}
+                    </div>
+
+                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-6">
                         <div>
-                            <h3 className="text-2xl md:text-3xl font-heading font-bold text-white mb-2">
-                                Why Growing SMBs Switch to AI Automation
+                            <h3 className="text-xl md:text-2xl font-heading font-bold text-white mb-1">
+                                Want to know what you can automate in your business?
                             </h3>
                             <p className="text-gray-400 text-sm md:text-base">
-                                Built with reliable tools including n8n, WhatsApp Business API, OpenAI/Gemini models, and custom webhooks.
+                                Share your current workflow with us and we&apos;ll show you where AI automation can save time and money.
                             </p>
                         </div>
                         <button
                             onClick={() =>
                                 window.dispatchEvent(
                                     new CustomEvent("open-lead-form", {
-                                        detail: "AI Automation for SMBs - Free Workflow Audit"
+                                        detail: "AI Automation for SMBs - Process Audit"
                                     })
                                 )
                             }
                             className="shrink-0 inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-primary hover:bg-primary/90 text-white font-semibold text-sm transition-all shadow-[0_0_25px_rgba(37,99,235,0.4)] hover:scale-[1.02]"
                         >
-                            Get a Free Automation Audit
+                            Discuss Your Process
                             <ArrowRight className="w-4 h-4" />
                         </button>
-                    </div>
-
-                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-                        {smbComparisons.map((row, idx) => (
-                            <div
-                                key={idx}
-                                className="p-5 rounded-2xl bg-[#0B1426] border border-white/5 flex flex-col justify-between"
-                            >
-                                <span className="text-xs font-bold uppercase tracking-wider text-gray-500 mb-3 block">
-                                    {row.area}
-                                </span>
-                                <div className="space-y-3">
-                                    <div>
-                                        <span className="text-[11px] text-gray-500 block">Before:</span>
-                                        <span className="text-xs text-gray-400">{row.manual}</span>
-                                    </div>
-                                    <div className="pt-2 border-t border-white/5">
-                                        <span className="text-[11px] text-growth font-semibold flex items-center gap-1 mb-0.5">
-                                            <CheckCircle2 className="w-3.5 h-3.5" /> With Scalix Labs:
-                                        </span>
-                                        <span className="text-sm font-semibold text-white">{row.automated}</span>
-                                    </div>
-                                </div>
-                            </div>
-                        ))}
                     </div>
                 </motion.div>
             </div>

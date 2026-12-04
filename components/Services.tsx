@@ -8,29 +8,28 @@ const services = [
     {
         id: "ai-automation-smb",
         title: "AI Automation for Small & Medium Businesses",
-        subtitle: "24/7 AI Agents, Workflow Automation & CRM Sync",
-        shortDesc: "Eliminate manual busywork and respond to leads in seconds. We build AI WhatsApp agents, n8n workflows, CRM automations, and custom AI copilots built specifically for SMBs.",
-        description: "Small and medium businesses lose hours every day to manual lead follow-ups, spreadsheet entry, and repetitive operational tasks. We design practical AI automation workflows that qualify leads on WhatsApp and web chat, sync directly with your CRM, automate follow-ups, and generate reports—saving 15+ hours a week.",
+        subtitle: "Process-Driven Automation That Saves Time & Money",
+        shortDesc: "Based on your unique business process, we identify repetitive manual work and build custom AI automations that save your team time and reduce operational costs.",
+        description: "Every small and medium business has repetitive daily tasks that slow down the team and increase costs. We study how your business operates, identify manual bottlenecks, and build practical AI automations around your exact workflow—helping you save time, minimize manual errors, and lower operational overhead.",
         icon: Bot,
         color: "from-cyan-400 to-emerald-500",
         textColor: "text-cyan-400",
         featured: true,
-        implementTitle: "What we automate:",
+        implementTitle: "How we help your business:",
         implementItems: [
-            "24/7 AI WhatsApp & Website Chat Agents",
-            "Automated Lead Capture & CRM Sync (HubSpot, Zoho, Sheets)",
-            "n8n, Make & API Workflow Pipelines",
-            "Smart WhatsApp & Email Follow-Up Sequences",
-            "Automated Quote, Invoice & KPI Reporting",
-            "Custom Internal AI Copilots Trained on Your SOPs"
+            "Workflow Audit Based on Your Current Process",
+            "Custom AI Automation for Repetitive Daily Tasks",
+            "Streamlined Operations Without Disrupting Your Team",
+            "Reduced Manual Errors & Faster Turnaround",
+            "Scalable Systems Tailored to Your Budget & Goals"
         ],
-        focusTitle: "SMB Impact:",
+        focusTitle: "Business Outcome:",
         focusItems: [
-            "Respond to leads in under 10 seconds.",
-            "Save 15+ hours weekly per team.",
-            "Scale output without adding headcount."
+            "Save valuable team hours every week.",
+            "Lower operational costs on repetitive work.",
+            "Focus your staff on customers and growth."
         ],
-        closingLine: "Enterprise-grade AI automation engineered for lean, fast-moving businesses."
+        closingLine: "Automation built around your business process—so you save time and money."
     },
     {
         id: "conversion-websites",

@@ -86,7 +86,7 @@ const organizationSchema = {
   logo: "https://www.scalixlabs.in/logo.png",
   image: "https://www.scalixlabs.in/logo.png",
   description:
-    "Scalix Labs is a web engineering, custom software, and AI automation agency for small and medium businesses (SMBs). We build conversion-focused websites with Next.js, custom SaaS and CRM platforms, 24/7 AI WhatsApp agents, n8n workflow automations, and SEO/GEO/AIO growth systems.",
+    "Scalix Labs is a web engineering, custom software, and AI automation agency for small and medium businesses (SMBs). Based on each business process, we build conversion-focused websites, custom software, practical AI automation to reduce repetitive work, and SEO/GEO/AIO growth systems.",
   foundingDate: "2024",
   address: {
     "@type": "PostalAddress",
@@ -113,9 +113,8 @@ const organizationSchema = {
   ],
   knowsAbout: [
     "AI Automation for Small and Medium Businesses",
-    "n8n Workflow Automation",
-    "AI WhatsApp Chatbots and Agents",
-    "CRM Automation",
+    "Business Process Automation",
+    "Repetitive Task Automation",
     "Web Development",
     "Custom Software Development",
     "Next.js",
@@ -157,7 +156,7 @@ const serviceSchema = {
       position: 1,
       name: "AI Automation for Small and Medium Businesses",
       description:
-        "24/7 AI WhatsApp and web chat agents, zero-touch lead capture and CRM sync, n8n and Make workflow pipelines, automated follow-ups, reporting automation, and custom internal AI copilots for SMBs.",
+        "Process-driven AI automation for small and medium businesses—helping teams automate repetitive daily work to save time and money.",
       provider: { "@type": "Organization", name: "Scalix Labs" },
       audience: { "@type": "BusinessAudience", name: "Small and Medium Businesses (SMBs)" },
       serviceType: "AI Workflow Automation",
@@ -227,7 +226,7 @@ const faqSchema = {
       name: "How does AI automation help small and medium businesses (SMBs)?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "We automate repetitive, time-consuming tasks for SMBs—including 24/7 AI WhatsApp and web chat agents, instant lead qualification, automatic CRM syncing (HubSpot, Zoho, Google Sheets), n8n multi-app workflows, automated follow-up sequences, and custom internal AI copilots. Most SMBs save 15+ hours per week and reply to leads in under 10 seconds.",
+        text: "Based on your specific business process, we study how your team handles daily operations and help automate repetitive manual work. This saves valuable staff time, reduces manual errors, and cuts operational costs—so your team can focus on customers and business growth.",
       },
     },
     {
@@ -251,7 +250,7 @@ const faqSchema = {
       name: "What technologies do you use for web, software, and AI automation?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "We specialize in Next.js, React, TypeScript, Node.js, Tailwind CSS, Prisma ORM, and PostgreSQL for web and custom software, deployed on Vercel or AWS. For AI automation, we build reliable pipelines using n8n, Make, WhatsApp Business API, OpenAI/Gemini/Claude APIs, and custom CRM webhooks.",
+        text: "We specialize in Next.js, React, TypeScript, Node.js, Tailwind CSS, Prisma ORM, and PostgreSQL for web and custom software, deployed on Vercel or AWS. For AI automation, we design solutions tailored to your existing business tools and processes.",
       },
     },
     {
