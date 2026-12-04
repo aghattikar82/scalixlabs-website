@@ -44,6 +44,11 @@ Full-funnel advertising across Google Ads, Meta Ads, and LinkedIn backed by auto
 
 ---
 
+## Industry-Specific Growth Solutions
+- [Real Estate Digital Growth](https://www.scalixlabs.in/real-estate-growth): Websites, project landing pages, Google & Meta ads, property lead generation, local SEO, CRM & WhatsApp automation for developers, builders, and property businesses.
+- [Healthcare Digital Growth](https://www.scalixlabs.in/healthcare-growth): Healthcare websites, specialty & doctor pages, local SEO & Google Business Profile, appointment enquiry workflows, CRM integrations, and automated reminders for hospitals, clinics, and dental practices.
+- [Education Digital Growth](https://www.scalixlabs.in/education-growth): Institutional websites, course & admission landing pages, student enquiry management, counselling appointment automation, and CRM integration for schools, colleges, coaching centres, and academies.
+
 ## Engagement Model (Feature-Led Custom Proposals)
 Rather than forcing rigid pricing tables, Scalix Labs scopes each engagement around the specific features, workflows, and growth targets a business needs:
 - **Growth Starter (Basic)**: Meta & Google Search management, conversion landing page, WhatsApp & lead form integration, basic email automation, monthly reporting.

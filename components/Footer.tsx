@@ -9,8 +9,8 @@ export default function Footer() {
             {/* Subtle background glow */}
             <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-3/4 h-32 bg-primary/10 blur-[100px] rounded-full pointer-events-none" />
             <div className="container mx-auto px-6 md:px-12 relative z-10">
-                <div className="grid grid-cols-1 md:grid-cols-5 gap-12 mb-16">
-                    <div className="md:col-span-2">
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-10 mb-16">
+                    <div className="sm:col-span-2 lg:col-span-2">
                         <Link href="/" className="text-2xl font-heading font-bold tracking-tight text-white flex items-center gap-2 mb-6">
                             <div className="w-8 h-8 rounded-lg bg-primary shadow-[0_0_15px_rgba(37,99,235,0.5)] flex items-center justify-center">
                                 <div className="w-3 h-3 bg-white rounded-full" />
@@ -22,31 +22,31 @@ export default function Footer() {
                         </p>
                         <div className="flex flex-wrap items-center gap-3">
                             {/* 1. LinkedIn */}
-                            <Link href="https://www.linkedin.com/company/scalixlabs/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full glass-card flex items-center justify-center text-gray-400 hover:text-[#0A66C2] hover:bg-white/5 hover:border-[#0A66C2]/50 transition-all hover:scale-110" title="LinkedIn">
+                            <Link href="https://www.linkedin.com/company/scalixlabs/" target="_blank" rel="noopener noreferrer" aria-label="Scalix Labs on LinkedIn" className="w-10 h-10 rounded-full glass-card flex items-center justify-center text-gray-400 hover:text-[#0A66C2] hover:bg-white/5 hover:border-[#0A66C2]/50 transition-all hover:scale-110" title="LinkedIn">
                                 <Linkedin className="w-5 h-5" />
                             </Link>
                             {/* 2. YouTube */}
-                            <Link href="https://www.youtube.com/@Scalix_Labs" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full glass-card flex items-center justify-center text-gray-400 hover:text-[#FF0000] hover:bg-white/5 hover:border-[#FF0000]/50 transition-all hover:scale-110" title="YouTube">
+                            <Link href="https://www.youtube.com/@Scalix_Labs" target="_blank" rel="noopener noreferrer" aria-label="Scalix Labs on YouTube" className="w-10 h-10 rounded-full glass-card flex items-center justify-center text-gray-400 hover:text-[#FF0000] hover:bg-white/5 hover:border-[#FF0000]/50 transition-all hover:scale-110" title="YouTube">
                                 <Youtube className="w-5 h-5" />
                             </Link>
                             {/* 3. X (Twitter) */}
-                            <Link href="https://x.com/scalixlabs" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full glass-card flex items-center justify-center text-gray-400 hover:text-white hover:bg-white/5 hover:border-gray-500/50 transition-all hover:scale-110" title="X (Twitter)">
+                            <Link href="https://x.com/scalixlabs" target="_blank" rel="noopener noreferrer" aria-label="Scalix Labs on X" className="w-10 h-10 rounded-full glass-card flex items-center justify-center text-gray-400 hover:text-white hover:bg-white/5 hover:border-gray-500/50 transition-all hover:scale-110" title="X (Twitter)">
                                 <Twitter className="w-5 h-5" />
                             </Link>
                             {/* 4. Medium */}
-                            <Link href="https://medium.com/@a.scalixlabs" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full glass-card flex items-center justify-center text-gray-400 hover:text-white hover:bg-white/5 hover:border-white/50 transition-all hover:scale-110" title="Medium">
+                            <Link href="https://medium.com/@a.scalixlabs" target="_blank" rel="noopener noreferrer" aria-label="Scalix Labs on Medium" className="w-10 h-10 rounded-full glass-card flex items-center justify-center text-gray-400 hover:text-white hover:bg-white/5 hover:border-white/50 transition-all hover:scale-110" title="Medium">
                                 <BookOpen className="w-5 h-5" />
                             </Link>
                             {/* 5. Instagram */}
-                            <Link href="https://www.instagram.com/scalix_labs/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full glass-card flex items-center justify-center text-gray-400 hover:text-[#E1306C] hover:bg-white/5 hover:border-[#E1306C]/50 transition-all hover:scale-110" title="Instagram">
+                            <Link href="https://www.instagram.com/scalix_labs/" target="_blank" rel="noopener noreferrer" aria-label="Scalix Labs on Instagram" className="w-10 h-10 rounded-full glass-card flex items-center justify-center text-gray-400 hover:text-[#E1306C] hover:bg-white/5 hover:border-[#E1306C]/50 transition-all hover:scale-110" title="Instagram">
                                 <Instagram className="w-5 h-5" />
                             </Link>
                             {/* 6. Facebook */}
-                            <Link href="https://www.facebook.com/ScalixLabs" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full glass-card flex items-center justify-center text-gray-400 hover:text-[#1877F2] hover:bg-white/5 hover:border-[#1877F2]/50 transition-all hover:scale-110" title="Facebook">
+                            <Link href="https://www.facebook.com/ScalixLabs" target="_blank" rel="noopener noreferrer" aria-label="Scalix Labs on Facebook" className="w-10 h-10 rounded-full glass-card flex items-center justify-center text-gray-400 hover:text-[#1877F2] hover:bg-white/5 hover:border-[#1877F2]/50 transition-all hover:scale-110" title="Facebook">
                                 <Facebook className="w-5 h-5" />
                             </Link>
                             {/* 7. Threads */}
-                            <Link href="https://www.threads.com/@scalix_labs" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full glass-card flex items-center justify-center text-gray-400 hover:text-white hover:bg-white/5 hover:border-gray-500/50 transition-all hover:scale-110" title="Threads">
+                            <Link href="https://www.threads.com/@scalix_labs" target="_blank" rel="noopener noreferrer" aria-label="Scalix Labs on Threads" className="w-10 h-10 rounded-full glass-card flex items-center justify-center text-gray-400 hover:text-white hover:bg-white/5 hover:border-gray-500/50 transition-all hover:scale-110" title="Threads">
                                 <Hash className="w-5 h-5" />
                             </Link>
                         </div>
@@ -64,6 +64,15 @@ export default function Footer() {
                     </div>
 
                     <div>
+                        <h4 className="text-white font-semibold mb-6">Industries</h4>
+                        <ul className="space-y-4">
+                            <li><Link href="/real-estate-growth" className="text-gray-400 hover:text-white transition-colors">Real Estate Growth</Link></li>
+                            <li><Link href="/healthcare-growth" className="text-gray-400 hover:text-white transition-colors">Healthcare Growth</Link></li>
+                            <li><Link href="/education-growth" className="text-gray-400 hover:text-white transition-colors">Education Growth</Link></li>
+                        </ul>
+                    </div>
+
+                    <div>
                         <h4 className="text-white font-semibold mb-6">Company</h4>
                         <ul className="space-y-4">
                             <li><Link href="/#about" className="text-gray-400 hover:text-white transition-colors">About Us</Link></li>
@@ -72,6 +81,7 @@ export default function Footer() {
                             <li><Link href="/#faq" className="text-gray-400 hover:text-white transition-colors">FAQs</Link></li>
                             <li>
                                 <button
+                                    type="button"
                                     onClick={() => window.dispatchEvent(new CustomEvent("open-lead-form", { detail: "Footer" }))}
                                     className="text-gray-400 hover:text-white transition-colors text-left"
                                 >

@@ -10,6 +10,11 @@
 - [Performance Marketing](https://www.scalixlabs.in/#services): Structured acquisition advertising across Google, Meta, and LinkedIn designed to lower acquisition costs and scale ROI.
 - [Lead Generation Systems](https://www.scalixlabs.in/#services): Automated marketing funnels that capture high-intent inquiries and nurture them with WhatsApp and CRM integration.
 
+## Industry-Specific Growth Solutions
+- [Real Estate Digital Growth](https://www.scalixlabs.in/real-estate-growth): Websites, project landing pages, Google & Meta ads, property lead generation, local SEO, CRM & WhatsApp automation for developers, builders, and property businesses.
+- [Healthcare Digital Growth](https://www.scalixlabs.in/healthcare-growth): Healthcare websites, specialty & doctor pages, local SEO & Google Business Profile, appointment enquiry workflows, CRM integrations, and automated reminders for hospitals, clinics, and dental practices.
+- [Education Digital Growth](https://www.scalixlabs.in/education-growth): Institutional websites, course & admission landing pages, student enquiry management, counselling appointment automation, and CRM integration for schools, colleges, coaching centres, and academies.
+
 ## Growth Packages (Custom Proposals)
 - **Growth Starter (Basic)**: Meta & Google Search campaigns, conversion-focused landing page, WhatsApp & lead form integration, basic email automation, and monthly reporting.
 - **Performance Scale (Pro)**: Full Meta & Google (Search, Display, Retargeting) strategy, multi-page conversion optimization, email & WhatsApp automation sequences, basic SEO, and daily social media content.
