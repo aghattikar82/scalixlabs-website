@@ -28,7 +28,7 @@ export const metadata: Metadata = {
                 url: "/images/healthcare-growth.jpg",
                 width: 1200,
                 height: 675,
-                alt: "Modern private hospital and healthcare center architectural interior"
+                alt: "Medical specialists consulting with digital diagnostics in a modern clinic"
             }
         ]
     },
@@ -51,7 +51,7 @@ const healthcareConfig: IndustryLandingConfig = {
     primaryCtaText: "Discuss Your Healthcare Business",
     secondaryCtaText: "Explore Our Solutions",
     heroImage: "/images/healthcare-growth.jpg",
-    heroImageAlt: "Contemporary medical center reception atrium with glass and architectural lighting",
+    heroImageAlt: "Medical specialists in white coats discussing clinical data on a tablet in a contemporary hospital suite",
     heroImageCaption:
         "Designed for multi-specialty hospitals, specialty clinics, dental practices, diagnostic centres, and medical practitioners.",
     challengesEyebrow: "The Challenges",

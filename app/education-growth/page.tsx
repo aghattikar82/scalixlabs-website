@@ -28,7 +28,7 @@ export const metadata: Metadata = {
                 url: "/images/education-growth.jpg",
                 width: 1200,
                 height: 675,
-                alt: "Modern academic learning campus and contemporary library pavilion at twilight"
+                alt: "University students collaborating with an academic mentor in a modern campus library"
             }
         ]
     },
@@ -51,7 +51,7 @@ const educationConfig: IndustryLandingConfig = {
     primaryCtaText: "Grow Your Institution",
     secondaryCtaText: "Explore Our Solutions",
     heroImage: "/images/education-growth.jpg",
-    heroImageAlt: "Contemporary educational campus learning pavilion and library hall at twilight",
+    heroImageAlt: "University students and an academic mentor studying together in a modern campus library hall",
     heroImageCaption:
         "Engineered for universities, colleges, K-12 schools, coaching institutes, skill academies, and EdTech platforms.",
     challengesEyebrow: "The Challenges",

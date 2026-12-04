@@ -217,14 +217,14 @@ export default function IndustryLandingPage({ config }: { config: IndustryLandin
                             className="lg:col-span-5"
                         >
                             <div className="relative rounded-3xl overflow-hidden border border-white/15 bg-[#070D1B] shadow-2xl">
-                                <div className="relative aspect-[4/3] sm:aspect-[16/11] lg:aspect-[4/4.3] w-full">
+                                <div className="relative aspect-[16/10] sm:aspect-[16/10] lg:aspect-[16/11] w-full">
                                     <Image
                                         src={config.heroImage}
                                         alt={config.heroImageAlt}
                                         fill
                                         priority
                                         sizes="(max-width: 1024px) 100vw, 42vw"
-                                        className="object-cover"
+                                        className="object-cover object-center"
                                     />
                                     <div className="absolute inset-0 bg-gradient-to-t from-[#070D1B] via-[#070D1B]/25 to-transparent" />
                                 </div>
