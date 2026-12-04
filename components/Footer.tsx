@@ -77,8 +77,9 @@ export default function Footer() {
                         <ul className="space-y-4">
                             <li><Link href="/#about" className="text-gray-400 hover:text-white transition-colors">About Us</Link></li>
                             <li><Link href="/#work" className="text-gray-400 hover:text-white transition-colors">Selected Work</Link></li>
+                            <li><Link href="/blog" className="text-gray-400 hover:text-white transition-colors">Blog &amp; Insights</Link></li>
+                            <li><Link href="/careers" className="text-gray-400 hover:text-white transition-colors">Careers</Link></li>
                             <li><Link href="/#packages" className="text-gray-400 hover:text-white transition-colors">Packages</Link></li>
-                            <li><Link href="/#faq" className="text-gray-400 hover:text-white transition-colors">FAQs</Link></li>
                             <li>
                                 <button
                                     type="button"
@@ -96,6 +97,7 @@ export default function Footer() {
                         <ul className="space-y-4">
                             <li><Link href="/privacy-policy" className="text-gray-400 hover:text-white transition-colors">Privacy Policy</Link></li>
                             <li><Link href="/terms-of-service" className="text-gray-400 hover:text-white transition-colors">Terms of Service</Link></li>
+                            <li><Link href="/admin" className="text-gray-400 hover:text-white transition-colors">Admin Portal</Link></li>
                         </ul>
                     </div>
                 </div>

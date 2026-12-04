@@ -37,6 +37,8 @@ Next.js, React, TypeScript, Node.js, Tailwind CSS, Prisma, PostgreSQL, Vercel, D
 
 ## Contact & Collaboration
 - Website: https://www.scalixlabs.in
+- Blog & Insights: https://www.scalixlabs.in/blog
+- Careers: https://www.scalixlabs.in/careers
 - Inquiries: https://www.scalixlabs.in/#contact
 - LinkedIn: https://www.linkedin.com/company/scalixlabs/
 - YouTube: https://www.youtube.com/@Scalix_Labs

@@ -9,7 +9,8 @@ const navLinks = [
     { name: "Services", href: "/#services" },
     { name: "AI Automation", href: "/#ai-automation" },
     { name: "Our Work", href: "/#work" },
-    { name: "Packages", href: "/#packages" },
+    { name: "Blog", href: "/blog" },
+    { name: "Careers", href: "/careers" },
     { name: "Contact", href: "/#contact" },
 ];
 
@@ -60,7 +61,7 @@ export default function Navbar() {
 
                 {/* Desktop Nav */}
                 <div className="hidden lg:flex items-center gap-6">
-                    <div className="flex items-center gap-6 glass-card px-6 py-3 rounded-full">
+                    <div className="flex items-center gap-5 glass-card px-5 py-3 rounded-full">
                         {navLinks.slice(0, 2).map((link) => (
                             <Link
                                 key={link.name}

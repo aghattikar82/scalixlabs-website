@@ -11,30 +11,87 @@ datasource db {
 
 model Lead {
   id                  String   @id @default(uuid())
-  source              String   // e.g., "Pricing Form - Premium", "Hero - Strategy Call"
-  
+  source              String   // e.g., "Real Estate Growth Landing Page", "Hero - Strategy Call"
+
   // Basic Details
   name                String
   email               String
   phone               String?
   company             String?
   website             String?
-  
-  // Business Information (From Pricing & Audit Forms)
+
+  // Business Information
   industry            String?
   revenue             String?
   runningAds          String?
   adBudget            String?
-  
-  // Goals (From Services & Pricing Forms)
+
+  // Goals & Requirements
   goal                String?
   timeline            String?
   description         String?
-  
-  // Premium Specific (From Pricing Form)
+
+  // Premium Specific
   marketingSpend      String?
   expectedRevenueGoal String?
   teamSize            String?
 
+  // CRM Management Fields
+  status              String   @default("New")      // New, Contacted, Qualified, Proposal Sent, Won, Lost
+  priority            String   @default("Medium")   // Low, Medium, High
+  notes               String?
+  followUpDate        String?
+
   createdAt           DateTime @default(now())
+  updatedAt           DateTime @default(now()) @updatedAt
+}
+
+model JobOpening {
+  id               String   @id @default(uuid())
+  title            String
+  slug             String   @unique
+  department       String   // Engineering, AI & Automation, Growth Marketing, Design
+  location         String   @default("Bengaluru / Hybrid")
+  type             String   @default("Full-Time")
+  experience       String   @default("1–3 Years")
+  summary          String
+  responsibilities String
+  requirements     String
+  isActive         Boolean  @default(true)
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @default(now()) @updatedAt
+}
+
+model JobApplication {
+  id           String   @id @default(uuid())
+  jobId        String?
+  jobTitle     String
+  name         String
+  email        String
+  phone        String
+  experience   String?
+  portfolioUrl String?
+  linkedinUrl  String?
+  coverNote    String?
+  status       String   @default("New") // New, Shortlisted, Interview, Hired, Rejected
+  notes        String?
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model BlogPost {
+  id             String   @id @default(uuid())
+  title          String
+  slug           String   @unique
+  category       String
+  excerpt        String
+  content        String
+  author         String   @default("Scalix Labs Team")
+  readTime       String   @default("5 min read")
+  coverImage     String?
+  isPublished    Boolean  @default(true)
+  seoTitle       String?
+  seoDescription String?
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @default(now()) @updatedAt
 }

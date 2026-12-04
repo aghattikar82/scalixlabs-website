@@ -4,6 +4,7 @@
 User-agent: *
 Allow: /
 Disallow: /api/
+Disallow: /admin
 
 # OpenAI / ChatGPT Crawlers
 User-agent: GPTBot
