@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
-import nodemailer from "nodemailer";
+import { sendAdminNotification } from "@/lib/notifications";
 
 export async function POST(req: Request) {
     try {
@@ -9,6 +9,10 @@ export async function POST(req: Request) {
         const email = String(body.email || "").trim();
         const phone = String(body.phone || "").trim();
         const jobTitle = String(body.jobTitle || "General Application").trim();
+        const experience = body.experience ? String(body.experience).trim() : null;
+        const portfolioUrl = body.portfolioUrl ? String(body.portfolioUrl).trim() : null;
+        const linkedinUrl = body.linkedinUrl ? String(body.linkedinUrl).trim() : null;
+        const coverNote = body.coverNote ? String(body.coverNote).trim() : null;
 
         if (!name || !email || !phone) {
             return NextResponse.json(
@@ -18,8 +22,10 @@ export async function POST(req: Request) {
         }
 
         let applicationId = "fallback-application-id";
+        let crmLeadId: string | null = null;
 
         try {
+            // 1. Save in Careers Applicant Tracking (JobApplication)
             const application = await prisma.jobApplication.create({
                 data: {
                     jobId: body.jobId || null,
@@ -27,44 +33,48 @@ export async function POST(req: Request) {
                     name,
                     email,
                     phone,
-                    experience: body.experience ? String(body.experience).trim() : null,
-                    portfolioUrl: body.portfolioUrl ? String(body.portfolioUrl).trim() : null,
-                    linkedinUrl: body.linkedinUrl ? String(body.linkedinUrl).trim() : null,
-                    coverNote: body.coverNote ? String(body.coverNote).trim() : null,
+                    experience,
+                    portfolioUrl,
+                    linkedinUrl,
+                    coverNote,
                     status: "New"
                 }
             });
             applicationId = application.id;
+
+            // 2. Also save into CRM Lead table so all website submissions appear in CRM
+            const crmLead = await prisma.lead.create({
+                data: {
+                    source: `Careers - ${jobTitle}`,
+                    name,
+                    email,
+                    phone,
+                    website: portfolioUrl || linkedinUrl || null,
+                    industry: "Careers / Hiring",
+                    goal: `Applied for: ${jobTitle}${experience ? ` (${experience})` : ""}`,
+                    description: coverNote,
+                    status: "New",
+                    priority: "Medium",
+                    notes: linkedinUrl && portfolioUrl ? `LinkedIn: ${linkedinUrl}` : null
+                }
+            });
+            crmLeadId = crmLead.id;
         } catch (dbErr) {
-            console.warn("Could not save job application to DB:", dbErr);
+            console.warn("Could not save job application / CRM entry to DB:", dbErr);
         }
 
-        try {
-            if (process.env.EMAIL_USER && process.env.EMAIL_APP_PASSWORD) {
-                const transporter = nodemailer.createTransport({
-                    service: "gmail",
-                    auth: {
-                        user: process.env.EMAIL_USER,
-                        pass: process.env.EMAIL_APP_PASSWORD
-                    }
-                });
+        // 3. Notify Admin (Email + optional Webhook)
+        await sendAdminNotification({
+            event: "new_application",
+            subject: `New Career Application (${jobTitle}): ${name}`,
+            source: "Careers Page (/careers)",
+            name,
+            email,
+            phone,
+            fields: body
+        });
 
-                const summary = Object.entries(body)
-                    .map(([k, v]) => `${k}: ${v || "N/A"}`)
-                    .join("\n");
-
-                await transporter.sendMail({
-                    from: process.env.EMAIL_USER,
-                    to: "contact.scalixlabs@gmail.com",
-                    subject: `New Job Application (${jobTitle}): ${name}`,
-                    text: `New candidate application on Scalix Labs Careers:\n\n${summary}`
-                });
-            }
-        } catch (mailErr) {
-            console.error("Failed to send career notification email:", mailErr);
-        }
-
-        return NextResponse.json({ success: true, applicationId }, { status: 200 });
+        return NextResponse.json({ success: true, applicationId, crmLeadId }, { status: 200 });
     } catch (err) {
         console.error("Career application error:", err);
         return NextResponse.json({ success: false, error: "Internal Server Error" }, { status: 500 });

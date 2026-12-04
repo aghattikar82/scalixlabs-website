@@ -21,7 +21,8 @@ import {
     Lock,
     Eye,
     Edit3,
-    RefreshCw
+    RefreshCw,
+    Bell
 } from "lucide-react";
 
 interface LeadRecord {
@@ -171,6 +172,12 @@ export default function AdminDashboard() {
 
     // Application drawer state
     const [selectedApp, setSelectedApp] = useState<ApplicationRecord | null>(null);
+    const [notifOpen, setNotifOpen] = useState(false);
+    const [notificationConfig, setNotificationConfig] = useState<{
+        emailConfigured: boolean;
+        notifyEmail: string;
+        webhookConfigured: boolean;
+    }>({ emailConfigured: false, notifyEmail: "contact.scalixlabs@gmail.com", webhookConfigured: false });
 
     const showToast = (msg: string) => {
         setToast(msg);
@@ -190,6 +197,7 @@ export default function AdminDashboard() {
             setJobs(data.jobs || []);
             setApplications(data.applications || []);
             setBlogs(data.blogs || []);
+            if (data.notificationConfig) setNotificationConfig(data.notificationConfig);
         } catch (err) {
             console.error("Failed to fetch admin data:", err);
         } finally {
@@ -211,6 +219,18 @@ export default function AdminDashboard() {
             }
         })();
     }, []);
+
+    useEffect(() => {
+        if (!authenticated) return;
+        const interval = setInterval(() => {
+            loadOverview();
+        }, 30000);
+        return () => clearInterval(interval);
+    }, [authenticated]);
+
+    const newLeadsList = useMemo(() => leads.filter((l) => l.status === "New"), [leads]);
+    const newAppsList = useMemo(() => applications.filter((a) => a.status === "New"), [applications]);
+    const totalNewNotifications = newLeadsList.length + newAppsList.length;
 
     const handleLogin = async (e: React.FormEvent) => {
         e.preventDefault();
@@ -623,15 +643,100 @@ export default function AdminDashboard() {
                             Manage enquiries, publish SEO/GEO blog articles, and review candidate applications.
                         </p>
                     </div>
-                    <button
-                        type="button"
-                        onClick={loadOverview}
-                        disabled={loadingData}
-                        className="px-4 py-2.5 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 text-xs font-semibold text-gray-200 inline-flex items-center gap-2"
-                    >
-                        <RefreshCw className={`w-3.5 h-3.5 ${loadingData ? "animate-spin" : ""}`} />
-                        <span>Refresh</span>
-                    </button>
+                    <div className="flex items-center gap-3 relative">
+                        <div className="relative">
+                            <button
+                                type="button"
+                                aria-label="View notifications"
+                                onClick={() => setNotifOpen((prev) => !prev)}
+                                className="relative p-2.5 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 text-gray-200 transition-colors"
+                            >
+                                <Bell className="w-4 h-4" />
+                                {totalNewNotifications > 0 && (
+                                    <span className="absolute -top-1.5 -right-1.5 min-w-[20px] h-5 px-1 rounded-full bg-growth text-[11px] font-bold text-white flex items-center justify-center shadow-lg">
+                                        {totalNewNotifications}
+                                    </span>
+                                )}
+                            </button>
+
+                            {notifOpen && (
+                                <div className="absolute right-0 mt-2 w-80 sm:w-96 rounded-2xl bg-[#080F20] border border-white/15 shadow-2xl p-4 z-50">
+                                    <div className="flex items-center justify-between pb-3 mb-3 border-b border-white/10">
+                                        <span className="text-xs font-bold uppercase tracking-wider text-white">
+                                            New Alerts ({totalNewNotifications})
+                                        </span>
+                                        <button
+                                            type="button"
+                                            onClick={() => setNotifOpen(false)}
+                                            className="text-gray-400 hover:text-white"
+                                        >
+                                            <X className="w-4 h-4" />
+                                        </button>
+                                    </div>
+                                    {totalNewNotifications === 0 ? (
+                                        <p className="text-xs text-gray-400 py-4 text-center">
+                                            All website leads and applications have been reviewed.
+                                        </p>
+                                    ) : (
+                                        <div className="space-y-2 max-h-72 overflow-y-auto">
+                                            {newLeadsList.slice(0, 6).map((lead) => (
+                                                <button
+                                                    key={lead.id}
+                                                    type="button"
+                                                    onClick={() => {
+                                                        setNotifOpen(false);
+                                                        setActiveTab("crm");
+                                                        setSelectedLead(lead);
+                                                    }}
+                                                    className="w-full text-left p-3 rounded-xl bg-white/[0.03] hover:bg-white/[0.08] border border-white/5 transition-colors"
+                                                >
+                                                    <div className="flex items-center justify-between gap-2 mb-1">
+                                                        <span className="text-xs font-semibold text-blue-300 truncate">
+                                                            Lead • {lead.source}
+                                                        </span>
+                                                        <span className="w-2 h-2 rounded-full bg-growth shrink-0" />
+                                                    </div>
+                                                    <p className="text-sm font-semibold text-white">{lead.name}</p>
+                                                    <p className="text-xs text-gray-400 truncate">{lead.email}</p>
+                                                </button>
+                                            ))}
+                                            {newAppsList.slice(0, 4).map((app) => (
+                                                <button
+                                                    key={app.id}
+                                                    type="button"
+                                                    onClick={() => {
+                                                        setNotifOpen(false);
+                                                        setActiveTab("careers");
+                                                        setSelectedApp(app);
+                                                    }}
+                                                    className="w-full text-left p-3 rounded-xl bg-white/[0.03] hover:bg-white/[0.08] border border-white/5 transition-colors"
+                                                >
+                                                    <div className="flex items-center justify-between gap-2 mb-1">
+                                                        <span className="text-xs font-semibold text-emerald-300 truncate">
+                                                            Career • {app.jobTitle}
+                                                        </span>
+                                                        <span className="w-2 h-2 rounded-full bg-growth shrink-0" />
+                                                    </div>
+                                                    <p className="text-sm font-semibold text-white">{app.name}</p>
+                                                    <p className="text-xs text-gray-400 truncate">{app.email}</p>
+                                                </button>
+                                            ))}
+                                        </div>
+                                    )}
+                                </div>
+                            )}
+                        </div>
+
+                        <button
+                            type="button"
+                            onClick={loadOverview}
+                            disabled={loadingData}
+                            className="px-4 py-2.5 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 text-xs font-semibold text-gray-200 inline-flex items-center gap-2"
+                        >
+                            <RefreshCw className={`w-3.5 h-3.5 ${loadingData ? "animate-spin" : ""}`} />
+                            <span>Refresh</span>
+                        </button>
+                    </div>
                 </div>
 
                 {/* OVERVIEW TAB */}
@@ -1224,8 +1329,13 @@ export default function AdminDashboard() {
                                     Local mode writes to <code className="text-cyan-300">dev.db</code>. For persistent CRM, Blog, and Careers data on Vercel serverless deployments, configure a Turso LibSQL URL in <code className="text-cyan-300">DATABASE_URL</code>.
                                 </li>
                                 <li className="p-3.5 rounded-xl bg-white/[0.025] border border-white/5">
-                                    <strong className="text-white block mb-1">3. Email Alerts (EMAIL_USER &amp; EMAIL_APP_PASSWORD)</strong>
-                                    Enquiry forms and career applications send instant email alerts when Gmail SMTP credentials are configured.
+                                    <div className="flex items-center justify-between gap-2 mb-1">
+                                        <strong className="text-white">3. Email Alerts ({notificationConfig.notifyEmail})</strong>
+                                        <span className={`px-2 py-0.5 rounded-full text-[11px] font-semibold ${notificationConfig.emailConfigured ? "bg-emerald-500/15 text-emerald-300" : "bg-amber-500/15 text-amber-300"}`}>
+                                            {notificationConfig.emailConfigured ? "Active" : "Needs Env Vars"}
+                                        </span>
+                                    </div>
+                                    Set <code className="text-cyan-300">EMAIL_USER</code> and <code className="text-cyan-300">EMAIL_APP_PASSWORD</code> (Gmail App Password) to receive instant email alerts on every enquiry and application. Optional: set <code className="text-cyan-300">NOTIFY_WEBHOOK_URL</code> for instant Slack/WhatsApp/n8n alerts ({notificationConfig.webhookConfigured ? "Webhook Active" : "Not Set"}).
                                 </li>
                             </ul>
                         </div>

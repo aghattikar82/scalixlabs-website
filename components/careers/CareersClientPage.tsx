@@ -250,6 +250,7 @@ export default function CareersClientPage({ jobs }: { jobs: JobItem[] }) {
                             </h2>
                         </div>
 
+                        {departments.length > 2 && (
                         <div className="flex flex-wrap gap-2">
                             {departments.map((dept) => (
                                 <button
@@ -266,6 +267,7 @@ export default function CareersClientPage({ jobs }: { jobs: JobItem[] }) {
                                 </button>
                             ))}
                         </div>
+                        )}
                     </div>
 
                     <div className="space-y-4">

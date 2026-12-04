@@ -20,7 +20,16 @@ export async function GET() {
             prisma.blogPost.findMany({ orderBy: { createdAt: "desc" } })
         ]);
 
-        return NextResponse.json({ leads, jobs, applications, blogs }, { status: 200 });
+        const notificationConfig = {
+            emailConfigured: Boolean(process.env.EMAIL_USER && process.env.EMAIL_APP_PASSWORD),
+            notifyEmail: process.env.NOTIFY_EMAIL || "contact.scalixlabs@gmail.com",
+            webhookConfigured: Boolean(process.env.NOTIFY_WEBHOOK_URL)
+        };
+
+        return NextResponse.json(
+            { leads, jobs, applications, blogs, notificationConfig },
+            { status: 200 }
+        );
     } catch (err) {
         console.error("Failed to fetch admin overview:", err);
         return NextResponse.json({ error: "Database unavailable" }, { status: 500 });

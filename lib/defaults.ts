@@ -13,51 +13,6 @@ export const DEFAULT_JOBS = [
         requirements:
             "Strong proficiency in React, Next.js (App Router), TypeScript, and Tailwind CSS\nHands-on experience with SQL/PostgreSQL/SQLite and Prisma ORM\nUnderstanding of technical SEO, Schema.org markup, and performance optimization\nPortfolio or GitHub demonstrating shipped production web projects",
         isActive: true
-    },
-    {
-        title: "AI & Workflow Automation Engineer",
-        slug: "ai-workflow-automation-engineer",
-        department: "AI & Automation",
-        location: "Bengaluru / Remote",
-        type: "Full-Time",
-        experience: "1–3 Years",
-        summary:
-            "Analyze small and medium business processes and engineer practical AI automation workflows that eliminate repetitive manual tasks and save teams time and money.",
-        responsibilities:
-            "Map client business processes to identify repetitive operational bottlenecks\nDesign and deploy reliable AI and API automation pipelines around client tools\nIntegrate enquiry forms, CRMs, spreadsheets, email, and WhatsApp notifications\nDocument workflows and provide ongoing optimization for client teams",
-        requirements:
-            "Strong experience building business process automations, webhooks, and API integrations\nFamiliarity with modern LLM APIs, prompt engineering, and structured data extraction\nAbility to translate non-technical client workflows into clean automated systems\nClear communication and ownership mindset",
-        isActive: true
-    },
-    {
-        title: "Performance Marketing Specialist",
-        slug: "performance-marketing-specialist",
-        department: "Growth Marketing",
-        location: "Bengaluru / Hybrid",
-        type: "Full-Time",
-        experience: "1–4 Years",
-        summary:
-            "Plan, launch, and scale intent-driven Google Ads and Meta Ads campaigns across Real Estate, Healthcare, and Education clients.",
-        responsibilities:
-            "Structure full-funnel Google Search, Display, and Meta lead generation campaigns\nCollaborate on landing page conversion optimization and creative testing\nConfigure GA4, pixels, and conversion tracking for accurate enquiry attribution\nDeliver clear weekly performance insights focused on qualified lead cost and ROI",
-        requirements:
-            "Proven track record managing Google Ads and Meta Ads for lead generation businesses\nExperience in Real Estate, Healthcare, or Education verticals is a strong advantage\nAnalytical mindset with comfort in GA4, conversion tracking, and funnel reporting\nStrong copywriting instincts for ad creatives and landing headlines",
-        isActive: true
-    },
-    {
-        title: "UI/UX & Conversion Web Designer",
-        slug: "ui-ux-conversion-designer",
-        department: "Design",
-        location: "Remote / Hybrid",
-        type: "Full-Time / Contract",
-        experience: "1–3 Years",
-        summary:
-            "Design clean, editorial, high-converting web experiences and digital interfaces that communicate brand value and guide visitors to take action.",
-        responsibilities:
-            "Design modern wireframes, visual systems, and responsive page layouts in Figma\nPartner with engineers to ensure crisp typography, spacing, and subtle motion\nCreate industry-specific landing pages for Real Estate, Healthcare, and Education\nContinuously improve visual hierarchy and conversion clarity across client sites",
-        requirements:
-            "Strong Figma portfolio showcasing modern web/SaaS or editorial consultancy designs\nDeep understanding of typography, grid systems, contrast, and responsive layouts\nAbility to design for business conversion rather than purely decorative visuals\nFamiliarity with Tailwind CSS and modern frontend capabilities",
-        isActive: true
     }
 ];
 
