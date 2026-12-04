@@ -1,17 +1,17 @@
 export const DEFAULT_JOBS = [
     {
-        title: "Full-Stack Next.js Developer",
-        slug: "full-stack-nextjs-developer",
-        department: "Engineering",
+        title: "Web & Digital Solutions Trainee (Fresher)",
+        slug: "web-digital-solutions-fresher",
+        department: "Engineering & Growth",
         location: "Bengaluru / Hybrid",
-        type: "Full-Time",
-        experience: "1–3 Years",
+        type: "Full-Time / Internship",
+        experience: "Fresher (0–1 Year)",
         summary:
-            "Build high-converting web platforms, custom business portals, and scalable full-stack applications using Next.js, TypeScript, Tailwind CSS, and Prisma.",
+            "Kickstart your career working alongside our engineering and growth team—helping build modern websites, support AI automation workflows, and deliver client digital projects.",
         responsibilities:
-            "Architect and ship fast, SEO-friendly Next.js App Router applications\nCollaborate directly with growth and design leads to build conversion-focused interfaces\nBuild clean REST APIs, database schemas, and CRM/WhatsApp integrations\nOptimize Core Web Vitals, accessibility, and mobile responsiveness",
+            "Assist in building responsive web pages and landing experiences with modern frameworks\nSupport setup and testing of business workflow automations and lead forms\nHelp maintain technical SEO, content updates, and website quality checks\nCollaborate directly with mentors on real client deliverables",
         requirements:
-            "Strong proficiency in React, Next.js (App Router), TypeScript, and Tailwind CSS\nHands-on experience with SQL/PostgreSQL/SQLite and Prisma ORM\nUnderstanding of technical SEO, Schema.org markup, and performance optimization\nPortfolio or GitHub demonstrating shipped production web projects",
+            "Foundational knowledge of HTML, CSS, JavaScript, and React or Next.js\nStrong willingness to learn modern web tools, AI workflows, and digital growth systems\nGood problem-solving attitude, attention to detail, and clear communication\nPersonal projects, college coursework, or internship demos to share",
         isActive: true
     }
 ];
