@@ -7,7 +7,6 @@ export default function Footer() {
     return (
         <footer className="border-t border-white/5 bg-[#080d1a] pt-20 pb-10 relative overflow-hidden">
             {/* Subtle background glow */}
-            <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-3/4 h-32 bg-primary/10 blur-[100px] rounded-full pointer-events-none" />
             <div className="container mx-auto px-6 md:px-12 relative z-10">
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-10 mb-16">
                     <div className="sm:col-span-2 lg:col-span-2">
@@ -56,11 +55,11 @@ export default function Footer() {
                         <h4 className="text-white font-semibold mb-6">Services</h4>
                         <ul className="space-y-4">
                             <li><Link href="/ai-automation" className="text-gray-400 hover:text-white transition-colors">AI Automation Demo Centre</Link></li>
-                            <li><Link href="/#ai-automation" className="text-gray-400 hover:text-white transition-colors">AI Automation (SMBs)</Link></li>
-                            <li><Link href="/#services" className="text-gray-400 hover:text-white transition-colors">Web Development</Link></li>
-                            <li><Link href="/#services" className="text-gray-400 hover:text-white transition-colors">Custom Software</Link></li>
-                            <li><Link href="/#services" className="text-gray-400 hover:text-white transition-colors">SEO, GEO &amp; AIO Growth</Link></li>
-                            <li><Link href="/#services" className="text-gray-400 hover:text-white transition-colors">Performance Marketing</Link></li>
+                            <li><Link href="/services#ai-automation" className="text-gray-400 hover:text-white transition-colors">AI Automation (SMBs)</Link></li>
+                            <li><Link href="/services" className="text-gray-400 hover:text-white transition-colors">Web Development</Link></li>
+                            <li><Link href="/services" className="text-gray-400 hover:text-white transition-colors">Custom Software</Link></li>
+                            <li><Link href="/services" className="text-gray-400 hover:text-white transition-colors">SEO, GEO &amp; AIO Growth</Link></li>
+                            <li><Link href="/services" className="text-gray-400 hover:text-white transition-colors">Performance Marketing</Link></li>
                         </ul>
                     </div>
 
@@ -76,11 +75,12 @@ export default function Footer() {
                     <div>
                         <h4 className="text-white font-semibold mb-6">Company</h4>
                         <ul className="space-y-4">
-                            <li><Link href="/#about" className="text-gray-400 hover:text-white transition-colors">About Us</Link></li>
-                            <li><Link href="/#work" className="text-gray-400 hover:text-white transition-colors">Selected Work</Link></li>
+                            <li><Link href="/about" className="text-gray-400 hover:text-white transition-colors">About Us</Link></li>
+                            <li><Link href="/work" className="text-gray-400 hover:text-white transition-colors">Selected Work</Link></li>
                             <li><Link href="/blog" className="text-gray-400 hover:text-white transition-colors">Blog &amp; Insights</Link></li>
                             <li><Link href="/careers" className="text-gray-400 hover:text-white transition-colors">Careers</Link></li>
-                            <li><Link href="/#packages" className="text-gray-400 hover:text-white transition-colors">Packages</Link></li>
+                            <li><Link href="/contact" className="text-gray-400 hover:text-white transition-colors">Contact Us</Link></li>
+                            <li><Link href="/packages" className="text-gray-400 hover:text-white transition-colors">Packages</Link></li>
                             <li>
                                 <button
                                     type="button"
@@ -109,7 +109,7 @@ export default function Footer() {
                     </p>
                     <div className="mt-4 md:mt-0 flex items-center gap-2 text-sm text-gray-500">
                         <span>Designed for Scale</span>
-                        <div className="w-1.5 h-1.5 rounded-full bg-growth animate-pulse shadow-[0_0_10px_rgba(16,185,129,0.8)]" />
+                        <div className="w-1.5 h-1.5 rounded-full bg-growth shadow-[0_0_10px_rgba(16,185,129,0.8)]" />
                     </div>
                 </div>
             </div>

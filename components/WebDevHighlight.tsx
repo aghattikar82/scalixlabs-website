@@ -40,8 +40,6 @@ export default function WebDevHighlight() {
     return (
         <section className="py-24 relative overflow-hidden bg-[#020617]">
             {/* Background elements */}
-            <div className="absolute top-1/2 left-0 -translate-y-1/2 w-96 h-96 bg-primary/20 blur-[120px] rounded-full pointer-events-none" />
-            <div className="absolute top-1/2 right-0 -translate-y-1/2 w-96 h-96 bg-cyan-500/10 blur-[120px] rounded-full pointer-events-none" />
 
             <div className="container mx-auto px-6 max-w-7xl relative z-10">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
@@ -56,7 +54,7 @@ export default function WebDevHighlight() {
                             <span className="text-sm font-medium text-primary uppercase tracking-wider">Development & Engineering</span>
                         </div>
                         <h2 className="text-4xl md:text-5xl font-heading font-bold text-white mb-6">
-                            Websites & Software Engineered for <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-cyan-400">Global Scale</span>
+                            Websites & Software Engineered for <span className="text-primary">Global Scale</span>
                         </h2>
                         <p className="text-xl text-gray-400 mb-8 leading-relaxed">
                             We don&apos;t just build websites. We build <strong className="text-white">revenue engines and custom software</strong> for businesses worldwide. From landing pages to full SaaS platforms — engineered with Next.js, React, and modern cloud infrastructure.
@@ -109,7 +107,7 @@ export default function WebDevHighlight() {
                                 </div>
                                 
                                 <div className="p-8 mt-8 space-y-4">
-                                    <div className="h-6 w-3/4 bg-primary/20 rounded animate-pulse" />
+                                    <div className="h-6 w-3/4 bg-primary/20 rounded" />
                                     <div className="h-32 w-full bg-white/5 rounded" />
                                     <div className="grid grid-cols-2 gap-4">
                                         <div className="h-20 bg-white/5 rounded" />

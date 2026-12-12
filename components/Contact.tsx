@@ -46,7 +46,6 @@ export default function Contact() {
     };
     return (
         <section id="contact" className="py-24 relative overflow-hidden bg-background">
-            <div className="absolute bottom-0 right-0 w-1/2 h-1/2 bg-growth/5 blur-[120px] rounded-full pointer-events-none" />
 
             <div className="container mx-auto px-6 max-w-7xl relative z-10">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
@@ -58,7 +57,7 @@ export default function Contact() {
                         className="max-w-xl"
                     >
                         <h2 className="text-4xl md:text-6xl font-heading font-extrabold text-white mb-6">
-                            Ready to <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-cyan-400">Scale?</span>
+                            Ready to <span className="text-primary">Scale?</span>
                         </h2>
                         <p className="text-xl text-gray-400 mb-10 leading-relaxed">
                             Book a strategy call to see how Scalix Labs can engineer your next website, custom software, AI automation workflow, or SEO/GEO growth system.

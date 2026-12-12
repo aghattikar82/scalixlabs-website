@@ -67,8 +67,6 @@ export default function Process() {
     return (
         <section id="process" className="py-24 relative overflow-hidden bg-background border-t border-white/5">
             {/* Background Glows */}
-            <div className="absolute top-1/2 left-1/4 -translate-y-1/2 w-96 h-96 bg-primary/5 blur-[120px] rounded-full pointer-events-none" />
-            <div className="absolute top-1/2 right-1/4 -translate-y-1/2 w-96 h-96 bg-growth/5 blur-[120px] rounded-full pointer-events-none" />
 
             <div className="container mx-auto px-6 max-w-7xl relative z-10">
                 <div className="text-center mb-24 max-w-3xl mx-auto">
@@ -78,7 +76,7 @@ export default function Process() {
                         viewport={{ once: true }}
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-card mb-6 border border-primary/20 bg-primary/5"
                     >
-                        <span className="w-2 h-2 rounded-full bg-primary animate-pulse shadow-[0_0_10px_rgba(37,99,235,0.8)]" />
+                        <span className="w-2 h-2 rounded-full bg-primary shadow-[0_0_10px_rgba(37,99,235,0.8)]" />
                         <span className="text-sm font-semibold text-primary uppercase tracking-wider">Proprietary Framework</span>
                     </motion.div>
 

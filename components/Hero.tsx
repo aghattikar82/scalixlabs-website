@@ -1,145 +1,165 @@
 "use client";
 
-import { motion } from "framer-motion";
-import { ArrowRight, BarChart2, Sparkles } from "lucide-react";
-import { useEffect, useState } from "react";
+import Link from "next/link";
+import { ArrowRight, ArrowUpRight, BarChart2, Bot, Building2, Code2, Compass } from "lucide-react";
+
+const capabilityRoutes = [
+  {
+    code: "01",
+    title: "Services & Web Engineering",
+    detail: "Next.js websites, custom business software, SEO/GEO & performance growth.",
+    href: "/services",
+    icon: Code2,
+  },
+  {
+    code: "02",
+    title: "AI Automation Demo Centre",
+    detail: "Interactive workflow demos for Real Estate, Healthcare & Education.",
+    href: "/ai-automation",
+    icon: Bot,
+    badge: "Interactive",
+  },
+  {
+    code: "03",
+    title: "Selected Client Case Studies",
+    detail: "Production platforms delivered for YUKTA VERSE, SLN Homes & V2 Properties.",
+    href: "/work",
+    icon: Building2,
+  },
+  {
+    code: "04",
+    title: "Growth Packages & Scoping",
+    detail: "Feature-structured plans and custom automation roadmaps.",
+    href: "/packages",
+    icon: Compass,
+  },
+];
 
 export default function Hero() {
-    const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
-
-    useEffect(() => {
-        const handleMouseMove = (e: MouseEvent) => {
-            setMousePosition({
-                x: (e.clientX / window.innerWidth - 0.5) * 20,
-                y: (e.clientY / window.innerHeight - 0.5) * 20,
-            });
-        };
-        window.addEventListener("mousemove", handleMouseMove);
-        return () => window.removeEventListener("mousemove", handleMouseMove);
-    }, []);
-
-    return (
-        <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20 pb-16">
-            {/* Background Effects */}
-            <div className="absolute inset-0 z-0">
-                <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-primary/20 blur-[120px] rounded-full mix-blend-screen" />
-                <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-growth/20 blur-[120px] rounded-full mix-blend-screen" />
-
-                {/* Animated Particles */}
-                <div className="absolute inset-0 overflow-hidden pointer-events-none">
-                    {Array.from({ length: 20 }).map((_, i) => (
-                        <motion.div
-                            key={i}
-                            className="absolute w-1 h-1 bg-white/20 rounded-full"
-                            initial={{
-                                x: Math.random() * (typeof window !== "undefined" ? window.innerWidth : 1000),
-                                y: Math.random() * (typeof window !== "undefined" ? window.innerHeight : 1000),
-                            }}
-                            animate={{
-                                y: [null, Math.random() * -500],
-                                opacity: [0, 1, 0],
-                            }}
-                            transition={{
-                                duration: Math.random() * 10 + 10,
-                                repeat: Infinity,
-                                ease: "linear",
-                            }}
-                        />
-                    ))}
-                </div>
+  return (
+    <section className="relative bg-background border-b border-white/10 pt-32 pb-20 md:pt-40 md:pb-24">
+      <div className="container mx-auto px-6 md:px-12 max-w-7xl">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
+          {/* Left Executive Column */}
+          <div className="lg:col-span-7">
+            <div className="inline-flex items-center gap-2.5 text-xs font-bold uppercase tracking-[0.18em] text-growth mb-6">
+              <span className="w-2 h-2 rounded-full bg-growth" aria-hidden="true" />
+              <span>Web Engineering • Custom Software • SMB AI Automation</span>
             </div>
 
-            <div className="container mx-auto px-6 relative z-10">
-                <div className="flex flex-col items-center text-center max-w-5xl mx-auto">
-                    <motion.div
-                        initial={{ opacity: 0, y: 30 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        transition={{ duration: 0.8, ease: "easeOut" }}
-                        className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-card mb-8 border border-primary/30"
-                    >
-                        <Sparkles className="w-4 h-4 text-growth" />
-                        <span className="text-sm font-medium text-gray-300">Web Engineering, AI Automation &amp; Digital Growth</span>
-                    </motion.div>
+            <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-[4.25rem] font-heading font-extrabold tracking-tight text-white leading-[1.06] mb-6">
+              Scalix Labs.
+              <span className="block text-gray-300 font-bold mt-2">
+                Websites, Custom Software &amp;{" "}
+                <span className="text-primary">AI Automation.</span>
+              </span>
+            </h1>
 
-                    <motion.h1
-                        initial={{ opacity: 0, y: 30 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        transition={{ duration: 0.8, delay: 0.1, ease: "easeOut" }}
-                        style={{
-                            transform: `translate(${mousePosition.x * -0.5}px, ${mousePosition.y * -0.5}px)`
-                        }}
-                        className="mb-8"
-                    >
-                        <span className="block text-6xl md:text-8xl font-heading font-extrabold tracking-tight text-transparent bg-clip-text bg-gradient-to-b from-white to-white/60 mb-5 drop-shadow-2xl">
-                            Scalix Labs
-                        </span>
-                        <span className="block text-2xl sm:text-3xl md:text-5xl font-bold tracking-tight text-gray-300">
-                            Websites. Custom Software.{" "}
-                            <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-cyan-400 to-growth">
-                                AI Automation.
-                            </span>
-                        </span>
-                    </motion.h1>
+            <p className="text-base sm:text-lg text-gray-300 max-w-2xl leading-relaxed mb-9">
+              We build high-performance websites, bespoke software platforms, and practical AI
+              automation workflows for small and medium businesses—engineered for search visibility,
+              clean operations, and measurable lead conversion.
+            </p>
 
-                    <motion.p
-                        initial={{ opacity: 0 }}
-                        animate={{ opacity: 1 }}
-                        transition={{ duration: 0.8, delay: 0.4 }}
-                        className="text-lg md:text-xl text-gray-400 max-w-3xl mb-12 leading-relaxed"
-                    >
-                        We build high-performance websites, custom software, and practical AI automation systems for small and medium businesses—engineered to rank on search and AI engines, automate operations, and turn traffic into qualified revenue.
-                    </motion.p>
+            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 mb-12">
+              <button
+                type="button"
+                onClick={() =>
+                  window.dispatchEvent(
+                    new CustomEvent("open-lead-form", { detail: "Hero - Strategy Call" })
+                  )
+                }
+                className="inline-flex items-center justify-center gap-2.5 px-7 py-4 bg-primary hover:bg-blue-700 text-white rounded-lg font-semibold text-sm sm:text-base transition-colors"
+              >
+                <span>Book a Strategy Call</span>
+                <ArrowRight className="w-4 h-4" aria-hidden="true" />
+              </button>
 
-                    <motion.div
-                        initial={{ opacity: 0, y: 20 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        transition={{ duration: 0.8, delay: 0.5 }}
-                        className="flex flex-col sm:flex-row items-center gap-6"
-                    >
-                        <button
-                            onClick={() => window.dispatchEvent(new CustomEvent("open-lead-form", { detail: "Hero - Strategy Call" }))}
-                            className="group relative inline-flex items-center justify-center gap-3 px-8 py-4 bg-primary text-white rounded-full font-semibold overflow-hidden transition-all hover:scale-105 shadow-[0_0_40px_rgba(37,99,235,0.4)] hover:shadow-[0_0_60px_rgba(37,99,235,0.6)] w-full sm:w-auto"
-                        >
-                            <div className="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-out" />
-                            <span className="relative flex items-center gap-2">
-                                Book a Strategy Call <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
-                            </span>
-                        </button>
-
-                        <button
-                            onClick={() => {
-                                const element = document.getElementById("work");
-                                element?.scrollIntoView({ behavior: "smooth" });
-                            }}
-                            className="group inline-flex items-center justify-center gap-3 px-8 py-4 bg-transparent border border-white/20 text-white rounded-full font-semibold transition-all hover:bg-white/5 hover:border-white/40 w-full sm:w-auto"
-                        >
-                            <BarChart2 className="w-5 h-5 text-growth" />
-                            Explore Case Studies
-                        </button>
-                    </motion.div>
-
-                    {/* Trust indicators */}
-                    <motion.div
-                        initial={{ opacity: 0 }}
-                        animate={{ opacity: 1 }}
-                        transition={{ duration: 0.8, delay: 0.8 }}
-                        className="mt-16 flex flex-wrap items-center justify-center gap-8 text-sm text-gray-500"
-                    >
-                        <div className="flex items-center gap-2">
-                            <div className="w-2 h-2 rounded-full bg-growth animate-pulse" />
-                            <span>4,500+ Qualified Inquiries</span>
-                        </div>
-                        <div className="flex items-center gap-2">
-                            <div className="w-2 h-2 rounded-full bg-primary animate-pulse" />
-                            <span>SMB AI Workflow Automation</span>
-                        </div>
-                        <div className="flex items-center gap-2">
-                            <div className="w-2 h-2 rounded-full bg-cyan-400 animate-pulse" />
-                            <span>SEO, GEO &amp; Next.js Architecture</span>
-                        </div>
-                    </motion.div>
-                </div>
+              <Link
+                href="/work"
+                className="inline-flex items-center justify-center gap-2.5 px-7 py-4 border border-white/15 bg-white/[0.03] hover:bg-white/[0.08] text-white rounded-lg font-semibold text-sm sm:text-base transition-colors"
+              >
+                <BarChart2 className="w-4 h-4 text-growth" aria-hidden="true" />
+                <span>Explore Case Studies</span>
+              </Link>
             </div>
-        </section>
-    );
+
+            {/* Clean Architectural Metrics Row */}
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-8 border-t border-white/10">
+              <div>
+                <div className="text-xl font-heading font-bold text-white">4,500+</div>
+                <div className="text-xs text-gray-400 mt-0.5">Qualified Business Inquiries</div>
+              </div>
+              <div>
+                <div className="text-xl font-heading font-bold text-white">Next.js &amp; SaaS</div>
+                <div className="text-xs text-gray-400 mt-0.5">Full-Stack Web Engineering</div>
+              </div>
+              <div>
+                <div className="text-xl font-heading font-bold text-white">SEO, GEO &amp; AIO</div>
+                <div className="text-xs text-gray-400 mt-0.5">Search &amp; AI Visibility Systems</div>
+              </div>
+            </div>
+          </div>
+
+          {/* Right Multi-Page Capabilities Directory Panel */}
+          <div className="lg:col-span-5">
+            <div className="rounded-2xl border border-white/10 bg-[#0F1A30] p-6 sm:p-7">
+              <div className="flex items-center justify-between pb-4 mb-4 border-b border-white/10">
+                <div>
+                  <div className="text-[11px] font-bold uppercase tracking-[0.16em] text-gray-400">
+                    Explore Scalix Labs
+                  </div>
+                  <div className="text-sm font-semibold text-white mt-0.5">
+                    Capabilities &amp; Interactive Demos
+                  </div>
+                </div>
+                <Link
+                  href="/contact"
+                  className="text-xs font-semibold text-primary hover:text-blue-400 transition-colors"
+                >
+                  Contact Us →
+                </Link>
+              </div>
+
+              <div className="space-y-3">
+                {capabilityRoutes.map((item) => (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    className="group block rounded-xl border border-white/10 bg-background/70 hover:bg-background hover:border-primary/50 p-4 transition-all"
+                  >
+                    <div className="flex items-start justify-between gap-3">
+                      <div className="flex items-start gap-3">
+                        <div className="w-9 h-9 rounded-lg bg-white/[0.04] border border-white/10 flex items-center justify-center text-primary shrink-0 mt-0.5">
+                          <item.icon className="w-4 h-4" aria-hidden="true" />
+                        </div>
+                        <div>
+                          <div className="flex items-center gap-2">
+                            <span className="text-[11px] font-mono text-gray-500">{item.code}</span>
+                            <h2 className="text-sm font-bold text-white group-hover:text-blue-300 transition-colors">
+                              {item.title}
+                            </h2>
+                            {item.badge && (
+                              <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-growth/15 text-growth border border-growth/30">
+                                {item.badge}
+                              </span>
+                            )}
+                          </div>
+                          <p className="text-xs text-gray-400 mt-1 leading-relaxed">{item.detail}</p>
+                        </div>
+                      </div>
+                      <ArrowUpRight
+                        className="w-4 h-4 text-gray-500 group-hover:text-white shrink-0 mt-1 transition-colors"
+                        aria-hidden="true"
+                      />
+                    </div>
+                  </Link>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
 }

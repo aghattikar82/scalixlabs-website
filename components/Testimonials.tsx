@@ -30,8 +30,6 @@ const testimonials = [
 export default function Testimonials() {
     return (
         <section className="py-24 relative overflow-hidden bg-[#070D1B] border-t border-white/5">
-            <div className="absolute top-1/2 left-0 w-96 h-96 bg-primary/10 blur-[120px] rounded-full pointer-events-none" />
-            <div className="absolute top-1/2 right-0 w-96 h-96 bg-growth/10 blur-[120px] rounded-full pointer-events-none" />
 
             <div className="container mx-auto px-6 max-w-7xl relative z-10">
                 <div className="text-center mb-16">
@@ -52,7 +50,7 @@ export default function Testimonials() {
                         transition={{ delay: 0.1 }}
                         className="text-4xl md:text-5xl font-heading font-bold text-white mb-6"
                     >
-                        What Our Clients <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-cyan-400">Say</span>
+                        What Our Clients <span className="text-primary">Say</span>
                     </motion.h2>
                 </div>
 

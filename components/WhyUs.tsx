@@ -25,7 +25,6 @@ export default function WhyUs() {
     return (
         <section id="about" className="py-24 relative bg-background border-y border-white/5 overflow-hidden">
             <div className="absolute inset-0 z-0">
-                <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full max-w-lg h-[400px] bg-primary/10 blur-[120px] rounded-full pointer-events-none" />
             </div>
 
             <div className="container mx-auto px-6 max-w-7xl relative z-10 text-center">
@@ -45,7 +44,7 @@ export default function WhyUs() {
                     transition={{ delay: 0.1 }}
                     className="text-4xl md:text-5xl font-heading font-bold text-white mb-16"
                 >
-                    We don&apos;t guess. We <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-cyan-400">Engineer.</span>
+                    We don&apos;t guess. We <span className="text-primary">Engineer.</span>
                 </motion.h2>
 
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-8">

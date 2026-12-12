@@ -172,7 +172,7 @@ export default async function BlogDetailPage({ params }: { params: { slug: strin
                             Talk with Scalix Labs about custom website development, process-driven AI automation, or industry growth systems.
                         </p>
                         <Link
-                            href="/#contact"
+                            href="/contact"
                             className="inline-flex items-center justify-center px-7 py-3.5 rounded-full bg-primary hover:bg-primary/90 text-white font-semibold text-sm transition-all"
                         >
                             Book a Free Strategy Call

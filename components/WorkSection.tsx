@@ -8,8 +8,6 @@ export default function WorkSection() {
     return (
         <section id="work" className="py-24 relative overflow-hidden bg-[#070D1B] border-t border-white/5">
             {/* Ambient Background Glows */}
-            <div className="absolute top-0 right-1/4 w-96 h-96 bg-primary/10 blur-[140px] rounded-full pointer-events-none" />
-            <div className="absolute bottom-0 left-1/4 w-96 h-96 bg-growth/10 blur-[140px] rounded-full pointer-events-none" />
 
             <div className="container mx-auto px-6 max-w-7xl relative z-10">
                 {/* Section Header */}
@@ -31,7 +29,7 @@ export default function WorkSection() {
                         transition={{ delay: 0.1 }}
                         className="text-4xl md:text-5xl font-heading font-bold text-white mb-6"
                     >
-                        Proven Digital <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-cyan-400 to-growth">Case Studies</span>
+                        Proven Digital <span className="text-primary">Case Studies</span>
                     </motion.h2>
 
                     <motion.p
@@ -66,7 +64,7 @@ export default function WorkSection() {
                                             Full Stack Platform
                                         </span>
                                         <span className="px-3 py-1 rounded-full text-xs font-medium bg-growth/10 text-growth border border-growth/20 flex items-center gap-1.5">
-                                            <span className="w-2 h-2 rounded-full bg-growth animate-pulse" />
+                                            <span className="w-2 h-2 rounded-full bg-growth" />
                                             Live Project
                                         </span>
                                     </div>
@@ -193,7 +191,7 @@ export default function WorkSection() {
                                             Local SEO & Booking Engine
                                         </span>
                                         <span className="px-3 py-1 rounded-full text-xs font-medium bg-growth/10 text-growth border border-growth/20 flex items-center gap-1.5">
-                                            <span className="w-2 h-2 rounded-full bg-growth animate-pulse" />
+                                            <span className="w-2 h-2 rounded-full bg-growth" />
                                             Live Project
                                         </span>
                                     </div>

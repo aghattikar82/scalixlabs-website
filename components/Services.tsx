@@ -206,8 +206,6 @@ export default function Services() {
 
     return (
         <section id="services" className="py-24 relative overflow-hidden bg-background border-t border-white/5">
-            <div className="absolute top-0 left-1/4 w-96 h-96 bg-primary/5 blur-[120px] rounded-full pointer-events-none" />
-            <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-growth/5 blur-[120px] rounded-full pointer-events-none" />
 
             <div className="container mx-auto px-6 max-w-7xl relative z-10">
                 <div className="text-center mb-16">
@@ -228,7 +226,7 @@ export default function Services() {
                         transition={{ delay: 0.1 }}
                         className="text-4xl md:text-5xl font-heading font-bold text-white mb-6"
                     >
-                        Everything You Need to <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-cyan-400">Build, Automate &amp; Scale</span>
+                        Everything You Need to <span className="text-primary">Build, Automate &amp; Scale</span>
                     </motion.h2>
 
                     <motion.p

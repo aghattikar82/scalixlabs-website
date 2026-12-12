@@ -48,7 +48,6 @@ export default function FAQ() {
 
     return (
         <section id="faq" className="py-24 relative overflow-hidden bg-background border-t border-white/5">
-            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full max-w-lg h-[400px] bg-primary/5 blur-[120px] rounded-full pointer-events-none" />
 
             <div className="container mx-auto px-6 max-w-4xl relative z-10">
                 <div className="text-center mb-16">
@@ -69,7 +68,7 @@ export default function FAQ() {
                         transition={{ delay: 0.1 }}
                         className="text-4xl md:text-5xl font-heading font-bold text-white mb-6"
                     >
-                        Frequently Asked <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-cyan-400">Questions</span>
+                        Frequently Asked <span className="text-primary">Questions</span>
                     </motion.h2>
 
                     <motion.p

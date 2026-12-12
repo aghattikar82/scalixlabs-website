@@ -166,7 +166,7 @@ export default function YuktaverseClientPage() {
                             </a>
 
                             <Link
-                                href="/#work"
+                                href="/work"
                                 className="px-6 py-4 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 hover:border-white/20 text-gray-300 hover:text-white font-semibold text-base transition-all flex items-center gap-2"
                             >
                                 <ArrowLeft className="w-4 h-4" />
@@ -583,7 +583,7 @@ export default function YuktaverseClientPage() {
                         </button>
 
                         <Link
-                            href="/#services"
+                            href="/services"
                             className="px-6 py-4 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 hover:border-white/20 text-gray-300 hover:text-white font-semibold text-base transition-all"
                         >
                             Explore Our Services

@@ -411,7 +411,7 @@ export default function IndustryLandingPage({ config }: { config: IndustryLandin
                                 </h2>
                             </div>
                             <Link
-                                href="/#work"
+                                href="/work"
                                 className="text-sm font-medium text-blue-300 hover:text-white inline-flex items-center gap-1.5 transition-colors"
                             >
                                 View all case studies <ArrowRight className="w-4 h-4" />

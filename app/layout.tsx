@@ -107,7 +107,7 @@ const organizationSchema = {
     {
       "@type": "ContactPoint",
       contactType: "sales",
-      url: "https://www.scalixlabs.in/#contact",
+      url: "https://www.scalixlabs.in/contact",
       availableLanguage: ["English", "Hindi"],
     },
   ],

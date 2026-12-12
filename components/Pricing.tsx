@@ -96,7 +96,6 @@ export default function Pricing() {
 
     return (
         <section id="packages" className="py-24 relative overflow-hidden bg-background border-t border-white/5">
-            <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-2xl h-[400px] bg-primary/10 blur-[150px] rounded-full pointer-events-none" />
 
             <div className="container mx-auto px-6 max-w-7xl relative z-10">
                 <div className="text-center mb-16">
@@ -106,7 +105,7 @@ export default function Pricing() {
                         viewport={{ once: true }}
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-card mb-6"
                     >
-                        <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
+                        <span className="w-2 h-2 rounded-full bg-primary" />
                         <span className="text-sm font-medium text-primary uppercase tracking-wider">Growth Packages</span>
                     </motion.div>
                     <motion.h2
@@ -116,7 +115,7 @@ export default function Pricing() {
                         transition={{ delay: 0.1 }}
                         className="text-4xl md:text-5xl font-heading font-bold text-white mb-6"
                     >
-                        Feature-Packed Solutions <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-cyan-400">Built to Scale</span>
+                        Feature-Packed Solutions <span className="text-primary">Built to Scale</span>
                     </motion.h2>
                     <motion.p
                         initial={{ opacity: 0 }}
