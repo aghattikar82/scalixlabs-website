@@ -2,8 +2,12 @@ import type { Metadata } from "next";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import TrustedBy from "@/components/TrustedBy";
-import HomeDirectory from "@/components/HomeDirectory";
 import Authority from "@/components/Authority";
+import Services from "@/components/Services";
+import HomeAutomationShowcase from "@/components/HomeAutomationShowcase";
+import WorkSection from "@/components/WorkSection";
+import Testimonials from "@/components/Testimonials";
+import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import LeadFormModal from "@/components/LeadFormModal";
@@ -20,8 +24,12 @@ export default function Home() {
       <Navbar />
       <Hero />
       <TrustedBy />
-      <HomeDirectory />
       <Authority />
+      <Services />
+      <HomeAutomationShowcase />
+      <WorkSection />
+      <Testimonials />
+      <Contact />
       <Footer />
       <WhatsAppButton />
       <LeadFormModal />
