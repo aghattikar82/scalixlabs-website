@@ -7,11 +7,18 @@ import { Menu, X, ChevronDown } from "lucide-react";
 
 const navLinks = [
     { name: "Services", href: "/#services" },
-    { name: "AI Automation", href: "/#ai-automation" },
     { name: "Our Work", href: "/#work" },
     { name: "Blog", href: "/blog" },
     { name: "Careers", href: "/careers" },
     { name: "Contact", href: "/#contact" },
+];
+
+const automationLinks = [
+    { name: "AI Automation Demo Centre", href: "/ai-automation" },
+    { name: "Real Estate AI Demo", href: "/ai-automation/real-estate-ai" },
+    { name: "Healthcare AI Demo", href: "/ai-automation/healthcare-ai" },
+    { name: "Education AI Demo", href: "/ai-automation/education-ai" },
+    { name: "SMB Process Automation", href: "/#ai-automation" },
 ];
 
 const industryLinks = [
@@ -24,7 +31,9 @@ export default function Navbar() {
     const [isScrolled, setIsScrolled] = useState(false);
     const [isOpen, setIsOpen] = useState(false);
     const [industriesOpen, setIndustriesOpen] = useState(false);
+    const [automationOpen, setAutomationOpen] = useState(false);
     const dropdownRef = useRef<HTMLDivElement>(null);
+    const automationRef = useRef<HTMLDivElement>(null);
 
     useEffect(() => {
         const handleScroll = () => {
@@ -39,6 +48,9 @@ export default function Navbar() {
             if (dropdownRef.current && !dropdownRef.current.contains(e.target as Node)) {
                 setIndustriesOpen(false);
             }
+            if (automationRef.current && !automationRef.current.contains(e.target as Node)) {
+                setAutomationOpen(false);
+            }
         };
         document.addEventListener("mousedown", handleClickOutside);
         return () => document.removeEventListener("mousedown", handleClickOutside);
@@ -48,7 +60,7 @@ export default function Navbar() {
         <motion.nav
             initial={{ y: -100 }}
             animate={{ y: 0 }}
-            className={`fixed top-0 w-full z-50 transition-all duration-300 ${isScrolled ? "bg-background/85 backdrop-blur-md border-b border-white/5 py-4" : "bg-transparent py-6"
+            className={`fixed top-0 w-full z-50 transition-all duration-300 ${isScrolled ? "bg-background/85 backdrop-blur-md border-b border-white/5 py-4" : "bg-background/70 backdrop-blur-sm py-5"
                 }`}
         >
             <div className="container mx-auto px-6 md:px-12 flex items-center justify-between">
@@ -62,16 +74,49 @@ export default function Navbar() {
                 {/* Desktop Nav */}
                 <div className="hidden lg:flex items-center gap-6">
                     <div className="flex items-center gap-5 glass-card px-5 py-3 rounded-full">
-                        {navLinks.slice(0, 2).map((link) => (
-                            <Link
-                                key={link.name}
-                                href={link.href}
-                                className="text-sm font-medium text-gray-300 hover:text-white transition-colors relative group whitespace-nowrap"
+                        <Link
+                            href={navLinks[0].href}
+                            className="text-sm font-medium text-gray-300 hover:text-white transition-colors relative group whitespace-nowrap"
+                        >
+                            {navLinks[0].name}
+                            <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-growth transition-all group-hover:w-full" />
+                        </Link>
+
+                        {/* AI Automation Dropdown */}
+                        <div
+                            ref={automationRef}
+                            className="relative"
+                            onMouseEnter={() => setAutomationOpen(true)}
+                            onMouseLeave={() => setAutomationOpen(false)}
+                        >
+                            <button
+                                type="button"
+                                aria-expanded={automationOpen}
+                                aria-haspopup="true"
+                                onClick={() => setAutomationOpen((prev) => !prev)}
+                                className="flex items-center gap-1 text-sm font-medium text-gray-300 hover:text-white transition-colors whitespace-nowrap"
                             >
-                                {link.name}
-                                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-growth transition-all group-hover:w-full" />
-                            </Link>
-                        ))}
+                                <span>AI Automation</span>
+                                <ChevronDown className={`w-3.5 h-3.5 transition-transform duration-200 ${automationOpen ? "rotate-180" : ""}`} />
+                            </button>
+
+                            {automationOpen && (
+                                <div className="absolute top-full left-0 pt-3 w-64 z-50">
+                                    <div className="rounded-2xl bg-[#0B1426]/95 backdrop-blur-xl border border-white/10 shadow-2xl p-2 space-y-1">
+                                        {automationLinks.map((item) => (
+                                            <Link
+                                                key={item.href}
+                                                href={item.href}
+                                                onClick={() => setAutomationOpen(false)}
+                                                className="block px-3.5 py-2.5 rounded-xl text-sm text-gray-300 hover:text-white hover:bg-white/[0.06] transition-colors"
+                                            >
+                                                {item.name}
+                                            </Link>
+                                        ))}
+                                    </div>
+                                </div>
+                            )}
+                        </div>
 
                         {/* Industries Dropdown */}
                         <div
@@ -109,7 +154,7 @@ export default function Navbar() {
                             )}
                         </div>
 
-                        {navLinks.slice(2).map((link) => (
+                        {navLinks.slice(1).map((link) => (
                             <Link
                                 key={link.name}
                                 href={link.href}
@@ -159,6 +204,24 @@ export default function Navbar() {
                             {link.name}
                         </Link>
                     ))}
+
+                    <div className="pt-2 border-t border-white/10">
+                        <span className="text-xs font-bold uppercase tracking-wider text-gray-500 block mb-2">
+                            AI Automation Demos
+                        </span>
+                        <div className="flex flex-col gap-2 pl-2">
+                            {automationLinks.map((item) => (
+                                <Link
+                                    key={item.href}
+                                    href={item.href}
+                                    className="text-sm font-medium text-blue-300 hover:text-white py-1"
+                                    onClick={() => setIsOpen(false)}
+                                >
+                                    {item.name}
+                                </Link>
+                            ))}
+                        </div>
+                    </div>
 
                     <div className="pt-2 border-t border-white/10">
                         <span className="text-xs font-bold uppercase tracking-wider text-gray-500 block mb-2">

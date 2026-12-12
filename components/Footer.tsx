@@ -55,6 +55,7 @@ export default function Footer() {
                     <div>
                         <h4 className="text-white font-semibold mb-6">Services</h4>
                         <ul className="space-y-4">
+                            <li><Link href="/ai-automation" className="text-gray-400 hover:text-white transition-colors">AI Automation Demo Centre</Link></li>
                             <li><Link href="/#ai-automation" className="text-gray-400 hover:text-white transition-colors">AI Automation (SMBs)</Link></li>
                             <li><Link href="/#services" className="text-gray-400 hover:text-white transition-colors">Web Development</Link></li>
                             <li><Link href="/#services" className="text-gray-400 hover:text-white transition-colors">Custom Software</Link></li>
